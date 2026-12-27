@@ -1,0 +1,2 @@
+# python3 code/four_state/first_cycle/verify_finite_cycle.py --self-test
+PASS: exact stationary positive control and four negative controls; no cycle claimed

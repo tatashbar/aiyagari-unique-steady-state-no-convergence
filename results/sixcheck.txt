@@ -1,0 +1,2 @@
+# python3 code/certificates/sixcheck.py
+Stochastic tree upper bound 12429557/12500000 0.99436456

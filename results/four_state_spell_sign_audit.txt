@@ -1,0 +1,12 @@
+# python3 code/four_state/sign_check/spell_sign_audit.py
+alpha = 99*(800*f + 1)/(20*(79160*f + 617899))
+anti supply derivative = 4*(1975869000000*f**2 + 13782439365850*f - 6828259068109)/(31875*(800*f + 1)*(79160*f + 617899))
+uniform supply derivative = 2*(5927370000000*f**2 + 41889157644500*f - 52581703806257)/(31875*(800*f + 1)*(79160*f + 617899))
+anti residual = (5884896000000*f**2 + 39370809738400*f - 27332731803061)/(31875*(800*f + 1)*(79160*f + 617899))
+uniform residual = (1504000*f + 12357881)*(6540000*f - 8511419)/(31875*(800*f + 1)*(79160*f + 617899))
+Exact endpoint anti residuals: -122437184617/784750228125 1036811351273/4013354379375
+U numerator: Poly(11854740000000*f**2 + 83778315289000*f - 105163407612514, f, domain='ZZ')
+U denominator: 31875*(800*f + 1)*(79160*f + 617899)
+U numerator at hi: -40709764310214
+uniform strict reset ratio bound: 1953127673/659179687500
+PASS: exact independent derivative signs and KKT margin; IVT/IFT proof uses continuity and uniform nonzero symmetric derivative.

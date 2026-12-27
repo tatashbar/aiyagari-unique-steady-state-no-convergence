@@ -1,0 +1,26 @@
+# python3 code/four_state/partition_check/stationary_partition_descartes.py
+rich reset ratio phase 0 0.04747356890650738
+zero reset ratio phase 0 5.257477975067166e-05
+rich reset ratio phase 1 0.02878407129079196
+zero reset ratio phase 1 8.072289173075719e-05
+PASS independent exact full linear system, Euler, reset, mass, market-clearing, Cobb share
+e [1.2, 0.23788643399736908, 0.18894544889051168, 0.0008553266852390231] K [0.05925532334642082, 0.08962629602858069] L 0.4058989649229826
+assets [[0.0, 0.2, 0.07082605451379555, 0.15760555488237984, 0.0], [0.0, 0.01855692638429865, 0.0018049453534437448, 0.1482368511072499, 0.0]] consumption [[1.0, 0.174405983669108, 0.0348811967338216, 0.006083489427917833], [1.1850466748157014, 0.23700933496314028, 0.041335846203007585, 0.008267169240601517]]
+amplitude ratio 0.5125442064437635
+Jacobian [[-0.686072262930289, -0.8424176407356226], [-0.8162967586913887, -0.9621393064882316]] determinant -0.027565698340375568
+mask 0 degree 9 Descartes var 1 endpoint signs -1 1
+  root bracket 0.18491104125976562 0.1849114990234375 R 0.039515743941241153 a [0.0, 0.10739642421953174, 0.04009556863821101, 0.15317135935826548, 0.0] corner slack cnext-g*c []
+mask 1 degree 6 Descartes var 0 endpoint signs -1 -1
+mask 2 degree 5 Descartes var 1 endpoint signs -1 1
+  root bracket 0.21114089965820312 0.211141357421875 R 0.05882995726020474 a [0.0, 0.05735029069792262, 0.0, 0.14460373973119986, 0.0] corner slack cnext-g*c [(1, -0.006598273231758271)]
+mask 3 degree 3 Descartes var 0 endpoint signs -1 -1
+mask 4 degree 6 Descartes var 0 endpoint signs -1 -1
+mask 5 degree 3 Descartes var 0 endpoint signs -1 -1
+mask 6 degree 3 Descartes var 0 endpoint signs -1 -1
+mask 7 degree 0 Descartes var 0 endpoint signs -1 -1
+stationary reset ratio upper 0.03330860387635801
+stationary reset ratio upper 6.322536836155638e-05
+exact interval pass mask 0 g bracket 0.18491144068539142 0.18491144079715013
+mask2 invalid exact upper slack -0.006598275212758943
+exact interval pass mask 2 g bracket 0.2111412426456809 0.21114124275743962
+Exact global interest bound and conservative L-reset bound PASS 0.0030474514742924877 0.6895711156507557

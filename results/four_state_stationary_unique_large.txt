@@ -1,0 +1,13 @@
+# python3 code/four_state/stationary_check/stationary_unique_large.py
+mask 0 one isolated clearing root 184911/1000000 11557/62500 feasible
+mask 1 no clearing roots
+mask 2 one isolated clearing root 211141/1000000 105571/500000 violates reset KKT
+mask 3 no clearing roots
+mask 4 no clearing roots
+mask 5 no clearing roots
+mask 6 no clearing roots
+mask 7 no clearing roots
+EXACT global at-most-one stationary clearing price; one feasible spell root.
+Existence: at isolated mask-0 root, L cash bound and strict terminal KKT apply; Euler, positivity and bounded wealth certify unrestricted infinite-horizon optimality.
+Unique stationary joint law: L sets assets zero, the finite deterministic spell and stationary chain fix all phase assets.
+STATIONARY UNIQUENESS CERTIFICATE PASSED

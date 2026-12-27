@@ -1,4 +1,13 @@
-# python3 code/verify.py --jobs 4 --record
+# python3 code/verify.py --jobs 4
+seventeen 17 101 .96 .36 .08 Counter({'boxes': 75603, 'tests': 1266, 'pass': 729})
+runenv PASS simultaneous phase bounds
+check10 10 101 .94 .25 21/200 Counter({'boxes': 7760, 'tests': 268, 'pass': 238})
+moving 10 101 .94 .25 21/200 Counter({'boxes': 7760, 'tests': 268, 'pass': 238})
+further 11 101 .96 .30 21/200 Counter({'boxes': 1862, 'tests': 178, 'pass': 178})
+duration 16 101 .96 .36 .08 Counter({'boxes': 9858, 'tests': 258, 'pass': 225})
+check5 9 101 .94 .25 21/200 Counter({'boxes': 1738, 'tests': 191, 'pass': 191})
+lag 9 101 .94 .25 21/200 Counter({'boxes': 1738, 'tests': 191, 'pass': 191})
+phase PASS signed phase and trough tests
 sign PASS: benchmark derivatives verified by recurrence
 audit_local PASS. b* = 329105459/2829684000 alternating slope = -707421/1394972 common response = -699398057/47429048000
 cycle PASS: strict self-map and contraction, feasible interior spells, ratio in (1.00638,1.00639)
@@ -7,16 +16,35 @@ twenty_certificate PASS
 amplitudes PASS: aggregate percentage changes in both examples
 annual .96 .36 .08 5 p=2..13 [22, 43, 86, 129, 194, 259, 346, 434, 543, 655, 786, 922]
 annual_audit PASS independent annual verification
-phase PASS signed phase and trough tests
 phase_audit PASS independent phase comparison
 six PASS 3220 six-year infeasibility certificates
-capital_output PASS trough capital-output restrictions
 Six_matrix_audit PASS 3220 independent affine row combinations
 FourierAudit PASS constants in deterministic spell nonbifurcation proof
 SpellLong PASS all periods for the six subregions of the local spell theorem
 Spell38 PASS local spell result for every fixed period through curvature 3.8
+capital_output PASS trough capital-output restrictions
+sixcheck Stochastic tree upper bound 12429557/12500000 0.99436456
+long4 5.137953504950495 0.5928386618347934 0.0066609216579576296
+slowcheck upper bounds 0.6237828666074791 0.0066609216579576296 0.6304437882654367 759.906
+order PASS: signed order window, 1/16000 speed and irregular-cycle constants
+weighted PASS weighted Euler return ceilings
+weighted_audit PASS 29 earnings-weighted witnesses across 64 states, margin > 3 millionths
+persist PASS log persistence [.90,.95], beta>=.98, alpha<=.27, delta>=.11, gamma>=4
+newton_persist PASS: 350 degree-50 and 700 degree-7 polynomial checks via Newton interpolation
+predictor PASS earnings predictors of arbitrary dimension
+predcheck PASS all eight intervals and the three-state example
 IndependentSpell PASS independent point-value reconstruction of all local spell bounds
-additional_regions Period 11 threshold code 101 bounds 24/25 3/10 1/10 parameter leaves 307 capital boxes visited 4220
 phase_extrema_audit PASS separate simultaneous extrema verification
-runenv PASS simultaneous phase bounds
-All twenty checks passed.
+additional_regions Period 11 threshold code 101 bounds 24/25 3/10 1/10 parameter leaves 307 capital boxes visited 4220
+four_state_verify_finite_cycle_self_test PASS: exact stationary positive control and four negative controls; no cycle claimed
+four_state_verify_finite_cycle }
+four_state_rebuild_main_certificate PASS: regenerated every exact rational field of the main fixture
+four_state_exact_spell_jacobian }
+four_state_independent_large_cycle_audit Jacobian [[-0.686072262930289, -0.8424176407356226], [-0.8162967586913887, -0.9621393064882316]] determinant -0.027565698340375568
+four_state_stationary_partition_descartes Exact global interest bound and conservative L-reset bound PASS 0.0030474514742924877 0.6895711156507557
+four_state_four PASS invariant regime and two-price determinant bounds
+four_state_spell_sign_audit PASS: exact independent derivative signs and KKT margin; IVT/IFT proof uses continuity and uniform nonzero symmetric derivative.
+four_state_second PASS distinct second orbit, strict choices and positive index
+four_state_exact_stationary_uniqueness }
+four_state_stationary_unique_large STATIONARY UNIQUENESS CERTIFICATE PASSED
+All 48 checks passed.

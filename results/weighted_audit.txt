@@ -1,0 +1,2 @@
+# python3 code/certificates/weighted_audit.py
+PASS 29 earnings-weighted witnesses across 64 states, margin > 3 millionths

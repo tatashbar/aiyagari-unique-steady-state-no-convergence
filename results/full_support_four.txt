@@ -1,0 +1,10 @@
+weight 0 capital ratios of the two cycles [1.512544, 1.539398] stationary sign changes 1
+weight 1e-11 capital ratios of the two cycles [1.513336, 1.539386] stationary sign changes 1
+weight 3e-11 capital ratios of the two cycles [1.514957, 1.539361] stationary sign changes 1
+weight 1e-10 capital ratios of the two cycles [1.521096, 1.539274] stationary sign changes 1
+weight 1.5e-10 capital ratios of the two cycles [1.526037, 1.539212] stationary sign changes 1
+weight 2e-10 capital ratios of the two cycles [1.531619, 1.53915] stationary sign changes 1
+weight 2.5e-10 capital ratios of the two cycles [1.538112, 1.539088] stationary sign changes 1
+weight 3e-10 capital ratios of the two cycles ['none found', 'none found'] stationary sign changes 1
+weight 4e-10 capital ratios of the two cycles ['none found', 'none found'] stationary sign changes 1
+weight 5e-10 capital ratios of the two cycles ['none found', 'none found'] stationary sign changes 1

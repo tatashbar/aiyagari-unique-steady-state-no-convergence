@@ -1,0 +1,31 @@
+# python3 code/certificates/weighted.py
+9400 2500 1200 1 590 margin in billionths >= 280628
+9400 2500 1200 2 495 margin in billionths >= 138686
+9400 2500 1200 3 380 margin in billionths >= 87305
+9400 2500 1200 4 260 margin in billionths >= 19126
+9400 2500 1200 5 155 margin in billionths >= 46317
+9600 3600 800 1 400 margin in billionths >= 66175
+9600 3600 800 2 365 margin in billionths >= 28813
+9600 3600 800 3 325 margin in billionths >= 31556
+9600 3600 800 4 285 margin in billionths >= 31428
+9600 3600 800 5 245 margin in billionths >= 3572
+9800 2500 1200 1 170 margin in billionths >= 26342
+9800 2500 1200 2 105 margin in billionths >= 3973
+9800 2500 1200 3 30 margin in billionths >= 51917
+9800 2500 1200 4 -50 margin in billionths >= 12056
+9800 2500 1200 5 -115 margin in billionths >= 44769
+9900 3600 800 1 99 margin in billionths >= 22826
+9900 3600 800 2 93 margin in billionths >= 15155
+9900 3600 800 3 85 margin in billionths >= 13237
+9900 3600 800 4 75 margin in billionths >= 6336
+9900 3600 800 5 66 margin in billionths >= 6417
+9900 3000 1200 3 0 margin in billionths >= 97154
+9880 2500 1100 3 0 margin in billionths >= 283805
+9800 2700 1100 4 0 margin in billionths >= 64917
+9850 3000 1100 4 0 margin in billionths >= 41021
+9900 3200 1100 4 0 margin in billionths >= 135249
+9750 2700 1100 5 0 margin in billionths >= 331598
+9800 3000 1100 5 0 margin in billionths >= 171853
+9850 3200 1100 5 0 margin in billionths >= 170325
+9900 3500 1200 5 0 margin in billionths >= 277895
+PASS weighted Euler return ceilings

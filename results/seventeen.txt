@@ -1,0 +1,8 @@
+# python3 code/certificates/seventeen.py
+through 3/2 Counter({'boxes': 11162, 'tests': 200, 'pass': 118})
+through 2 Counter({'boxes': 29807, 'tests': 489, 'pass': 280})
+through 5/2 Counter({'boxes': 49565, 'tests': 788, 'pass': 447})
+through 3 Counter({'boxes': 63510, 'tests': 1023, 'pass': 581})
+through 4 Counter({'boxes': 74247, 'tests': 1220, 'pass': 695})
+through 5 Counter({'boxes': 75603, 'tests': 1266, 'pass': 729})
+17 101 .96 .36 .08 Counter({'boxes': 75603, 'tests': 1266, 'pass': 729})

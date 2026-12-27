@@ -1,0 +1,17 @@
+# python3 code/four_state/first_cycle/exact_spell_jacobian.py code/four_state/first_cycle/exact_spell_large_independent.json
+{
+  "det_sign": -1,
+  "det_approx": -0.027565698340375568,
+  "J_approx": [
+    [
+      -0.686072262930289,
+      -0.8424176407356226
+    ],
+    [
+      -0.8162967586913887,
+      -0.9621393064882316
+    ]
+  ],
+  "det_numerator_digits": 7872,
+  "det_denominator_digits": 7873
+}

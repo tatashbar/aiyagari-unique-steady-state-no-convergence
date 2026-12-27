@@ -1,0 +1,29 @@
+# python3 code/four_state/first_cycle/exact_stationary_uniqueness.py code/four_state/first_cycle/exact_spell_large_independent.json
+GLOBAL SCREEN and RESET PASS 0.007550551738381844 0.0072992700729927005 0.3615909612733154
+MASK (0, 0, 0) degree 0 roots []
+MASK (0, 0, 1) degree 3 roots []
+MASK (0, 1, 0) degree 3 roots []
+MASK (0, 1, 1) degree 6 roots []
+MASK (1, 0, 0) degree 3 roots []
+MASK (1, 0, 1) degree 3 roots [(0.2111412423651063, 0.2111412429378531, 1)]
+  root 0.2111412423651063 0.2111412429378531 admissibility [True, True, True, True, True, True, False, True, True]
+MASK (1, 1, 0) degree 6 roots []
+MASK (1, 1, 1) degree 9 roots [(0.18491144059604717, 0.18491144088080422, 1)]
+  root 0.18491144059604717 0.18491144088080422 admissibility [True, True, True, True, True, True, True, True, True]
+ADMISSIBLE ROOTS [((1, 1, 1), 0.18491144059604717, 0.18491144088080422, 1)]
+{
+  "stationary_unique": true,
+  "g_interval": [
+    "12434/67243",
+    "9657/52225"
+  ],
+  "mask": [
+    1,
+    1,
+    1
+  ],
+  "global_lower_R": "1/138",
+  "global_upper_R": "3/50",
+  "high_R_lower_bound_approx": 0.007550551738381844,
+  "reset_bound_approx": 0.3615909612733154
+}

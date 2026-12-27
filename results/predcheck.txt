@@ -1,0 +1,12 @@
+# python3 code/certificates/predcheck.py
+Exact lower bounds on inequality slack in billionths
+row   zero/eps.00205   net_cap_bp   cap/eps.002
+  1            58307           -5          8761
+  2            64894           -7          7639
+  3            95214          -10          2817
+  4            78816           -9           557
+  5            33593           -5          3423
+  6            76431           -8          4999
+  7           108744           -7         13526
+  8           132619          -11          1738
+PASS all eight intervals and the three-state example

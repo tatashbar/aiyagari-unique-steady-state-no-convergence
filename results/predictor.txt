@@ -1,0 +1,10 @@
+# python3 code/certificates/predictor.py
+990 250 120 4 940 955 350 390 separation in billionths >= 59070
+990 250 120 5 940 960 350 360 separation in billionths >= 65927
+985 270 110 4 940 960 440 470 separation in billionths >= 96886
+985 270 110 5 940 960 450 430 separation in billionths >= 80353
+990 300 100 5 950 960 380 430 separation in billionths >= 34195
+985 260 115 5 940 960 450 410 separation in billionths >= 77963
+990 250 120 4 900 960 310 450 separation in billionths >= 115375
+980 250 120 4 930 950 460 470 separation in billionths >= 134682
+PASS earnings predictors of arbitrary dimension

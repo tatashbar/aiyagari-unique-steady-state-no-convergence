@@ -1,0 +1,2 @@
+# python3 code/four_state/first_cycle/rebuild_main_certificate.py
+PASS: regenerated every exact rational field of the main fixture

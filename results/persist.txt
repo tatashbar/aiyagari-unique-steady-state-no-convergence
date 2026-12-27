@@ -1,0 +1,2 @@
+# python3 code/certificates/persist.py
+PASS log persistence [.90,.95], beta>=.98, alpha<=.27, delta>=.11, gamma>=4

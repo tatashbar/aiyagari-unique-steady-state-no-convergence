@@ -1,0 +1,2 @@
+# python3 code/certificates/newton_persist.py
+PASS: 350 degree-50 and 700 degree-7 polynomial checks via Newton interpolation
