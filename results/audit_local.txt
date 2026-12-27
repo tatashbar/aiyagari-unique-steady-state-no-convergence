@@ -1,0 +1,2 @@
+# python3 code/certificates/audit_local.py
+PASS. b* = 329105459/2829684000 alternating slope = -707421/1394972 common response = -699398057/47429048000

@@ -1,0 +1,8 @@
+# python3 code/optional/full_support.py
+weight 0 stationary returns [0.25] two-cycle ratio 1.006387
+weight 1e-21 stationary returns [0.25] two-cycle ratio 1.006307
+weight 1e-20 stationary returns [0.2499996] two-cycle ratio 1.005539
+weight 2e-20 stationary returns [0.2499992] two-cycle ratio 1.004539
+weight 5e-20 stationary returns [0.249998] no two-cycle located
+weight 1e-19 stationary returns [0.2499959] no two-cycle located
+weight 1e-16 stationary returns [0.245797] no two-cycle located

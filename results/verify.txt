@@ -1,0 +1,8 @@
+# python3 code/verify.py
+sign PASS: benchmark derivatives verified by recurrence
+audit_local PASS. b* = 329105459/2829684000 alternating slope = -707421/1394972 common response = -699398057/47429048000
+cycle PASS: strict self-map and contraction, feasible interior spells, ratio in (1.00638,1.00639)
+unique PASS: unique stationary clearing at 1/4 for every b in [0.11628,0.11631].
+twenty_certificate PASS
+amplitudes PASS: aggregate percentage changes in both examples
+All six checks passed.

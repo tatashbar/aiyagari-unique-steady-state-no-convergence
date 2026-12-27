@@ -1,0 +1,15 @@
+# python3 code/certificates/amplitudes.py
+Large example: high output, high consumption, percentage changes
+180.26982 verified
+179.46982 verified
+0.01451 verified
+-85.4933 verified
+-95.9980 verified
+1900.0000 verified
+0.1499 verified
+12.1616 verified
+Small example: percentage changes in capital, output, consumption
+0.6387 verified
+0.0036 verified
+0.0192 verified
+PASS: aggregate percentage changes in both examples

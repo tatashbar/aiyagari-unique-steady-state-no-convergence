@@ -1,0 +1,33 @@
+# python3 code/optional/second_check.py
+== A. Section 5, symbolic
+F_i(0) ok: True True
+divided equation ok: True
+== B. Section 5, design at small t, 60 digits, finite-difference Jacobian of clearing
+M 1.01 t 0.01 clearing err 2.37e-58 checks True det 9.01711e-5
+M 1.01 t 0.0001 clearing err 1.19e-53 checks True det 0.0101989
+M 1.01 t 1.0e-6 clearing err 2.56e-50 checks True det 1.02109
+M 2.0 t 0.01 clearing err 5.48e-58 checks True det 0.075859
+M 2.0 t 0.0001 clearing err 1.57e-53 checks True det 21.9162
+M 2.0 t 1.0e-6 clearing err 3.66e-50 checks True det 2206.56
+M 20.0 t 0.01 clearing err 4.59e-58 checks True det -8.66508
+M 20.0 t 0.0001 clearing err 7.56e-54 checks True det -1.86746
+M 20.0 t 1.0e-6 clearing err 7.95e-50 checks True det 733.932
+M 1000.0 t 0.01 clearing err 3.11e-57 checks False det -480.656
+M 1000.0 t 0.0001 clearing err 6.46e-54 checks True det -500.669
+M 1000.0 t 1.0e-6 clearing err 1.47e-49 checks True det -499.97
+== C. Twentyfold example
+det -6135.964854 e ['174.9017635', '4.380190883', '0.1276756419', '0.00037'] S ['1.0', '20.0']
+['19.865934', '0.94585146', '0.1290334', '-1.6226026e-61'] ['155.03583', '3.7290953', '0.093227383', '0.0022424094']
+['0.031520532', '0.0050324694', '0.022628006', '6.4752176e-61'] ['175.13242', '4.3783105', '0.10531202', '0.0026328006']
+det in log K -70.58446378
+== D. Small cycle, fixed preferences
+['1.003139902969355721952954', '0.9967733816399084797246059'] ratio 1.00638713016
+['0.0002043241989', '0.0002535808021', '0.0399197559', '4.861730686e-63'] ['1.0003134', '0.25016809', '0.062520261', '0.015635675'] resets True
+['0.0007965410633', '0.0007436285478', '0.04007861416', '-3.646298014e-63'] ['0.99968521', '0.24983434', '0.062481', '0.015614815'] resets True
+== E. Stationary clearing: second interval program (mpmath iv, 30 digits)
+.01 .249 sign -1 leaves 26863 depth 17
+.251 .6 sign 1 leaves 1353 depth 18
+b .11628 central slope range 0.014462545 0.015098173 F(1/4) -5.38e-43
+b .1163 central slope range 0.014502768 0.015138349 F(1/4) -5.38e-43
+b .11631 central slope range 0.01452288 0.015158437 F(1/4) -5.38e-43
+g(.6)>= 0.27679037 bound at (.6,.275) 0.016697
