@@ -1,6 +1,7 @@
 # A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model
 
-Tohid Atashbar. Version 1.3, 27 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version 1.4, 27 December 2026. Not yet peer reviewed.
+Version 1.4: DOI (to come)
 DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25695680
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
@@ -43,7 +44,7 @@ Can capital fluctuate permanently when the stationary equilibrium is unique? We 
 
 ## What is known and is used as such
 
-The model is that of Aiyagari (1994). A unique steady state together with a two-cycle was known in the deterministic Ramsey model with a borrowing constraint and unequal discount factors (Becker, 1980; Becker and Foias, 1987) and in an exchange economy with uninsurable endowment risk (Calvet, 2001). The result here is for the Aiyagari model, with common CRRA preferences, Cobb-Douglas production and idiosyncratic labor risk. Endogenous fluctuations were also known in other related economies: Bewley (1986), as described by Huggett (1995), Sorger (1994), and Angeletos and Calvet (2005). Huggett (1995, 1997) has nonmonotone transitions in the one-sector model with idiosyncratic shocks. Multiple steady states are studied by Acikgoz (2018), Walsh and Young (2024), Walsh (arXiv 2609.03730, 2026), Liu and Tian (https://doi.org/10.5281/zenodo.25034754, 2026) and the author's earlier text (https://github.com/tatashbar/aiyagari-positive-return-multiplicity, https://doi.org/10.5281/zenodo.25306843). Those results concern how many constant prices clear the market. The frequency range of two to eight years that motivates the annual comparisons is that of Baxter and King (1995).
+The model is that of Aiyagari (1994). A unique steady state together with a two-cycle was known in the deterministic Ramsey model with a borrowing constraint and unequal discount factors (Becker, 1980; Becker and Foias, 1987), in an exchange economy with uninsurable endowment risk (Calvet, 2001) and, from numerical calculations, in a production economy with uninsurable productivity risk (Angeletos and Calvet, 2005). The result here is for the Aiyagari model, with common CRRA preferences, Cobb-Douglas production and idiosyncratic labor risk. Endogenous fluctuations were also known in other related economies: Bewley (1986), as described by Huggett (1995), and Sorger (1994). Huggett (1995, 1997) has nonmonotone transitions in the one-sector model with idiosyncratic shocks. Multiple steady states are studied by Acikgoz (2018), Walsh and Young (2024), Walsh (arXiv 2609.03730, 2026), Liu and Tian (https://doi.org/10.5281/zenodo.25034754, 2026) and the author's earlier text (https://github.com/tatashbar/aiyagari-positive-return-multiplicity, https://doi.org/10.5281/zenodo.25306843). Those results concern how many constant prices clear the market. The range of two to eight years that motivates the annual comparisons is the one that Baxter and King (1999) recommend for annual data; their definition of the business cycle is six to 32 quarters.
 
 ## Limits
 
@@ -65,9 +66,9 @@ See the section of that name in the paper.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.
 
-## Changes from Version 1.2
+## Changes from Version 1.3
 
-Version 1.2 added Section 15 with Theorem 10 (the four-state economy), Section 14 (higher lower bounds for a 1% output swing, restrictions at every duration and tests for the sign of the stationary return) and Sections 13.3 and 13.4 with Theorem 9 (random earnings during a saving spell). Version 1.3 names Paper 4 of the series and changes nothing else.
+Version 1.2 added Section 15 with Theorem 10 (the four-state economy), Section 14 (higher lower bounds for a 1% output swing, restrictions at every duration and tests for the sign of the stationary return) and Sections 13.3 and 13.4 with Theorem 9 (random earnings during a saving spell). Version 1.3 names Paper 4 of the series and changes nothing else. Version 1.4 corrects sentences on cited work (Angeletos and Calvet, 2005; Baxter and King, 1999; Aiyagari, 1994) and brings the sentences on Paper 4 in line with its Version 1.1. No theorem, proof, number or program changed.
 
 ## Licence
 
@@ -75,6 +76,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model.* Version 1.3, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672721 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence.
+Atashbar, T. (2026). *A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model.* Version 1.4, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672721 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
