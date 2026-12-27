@@ -1,15 +1,16 @@
 # A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model
 
-Tohid Atashbar. Version 1.2, 27 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.2: https://doi.org/10.5281/zenodo.25677451
+Tohid Atashbar. Version 1.3, 27 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.3: (DOI to come)
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Uniqueness and Dynamics in the Aiyagari Model - Research Series, Paper 1. The series has three papers, all work in progress; for the most recent version of each, check its GitHub repository:
+Uniqueness and Dynamics in the Aiyagari Model - Research Series, Paper 1. The series has four papers, all work in progress; for the most recent version of each, check its GitHub repository:
 
 - Paper 1 (this repository): [A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence), https://doi.org/10.5281/zenodo.25672721
 - Paper 2: [A Unique Steady State Does Not Determine the Future in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity), https://doi.org/10.5281/zenodo.25672812
 - Paper 3: [Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence), https://doi.org/10.5281/zenodo.25672814
+- Paper 4: [Uniqueness of Transition Paths in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-transition-paths)
 
 ## What this is
 
@@ -17,7 +18,7 @@ A paper (`paper/a_unique_steady_state_does_not_guarantee_convergence_in_the_aiya
 
 ## The question
 
-Can capital fluctuate permanently when the stationary equilibrium is unique? We construct a four-state Aiyagari economy with a unique stationary equilibrium and a two-cycle in which capital rises by 51.25% and output by 0.30%. Paper 3 of the series certifies a second cycle in the same economy, with a 53.94% capital increase. This economy thus has one stationary equilibrium and at least two distinct endogenous cycles. A unique steady state and a capital ratio above 1.5 coexist under small changes in primitives, including full support of the earnings process. A separate construction attains any prescribed capital ratio. All examples use extreme parameters and are not calibrations. For annual discount factors of .94 to .99, risk aversion of 1 to 5, capital shares of .25 to .40 and depreciation of .04 to .12, a nonconstant cycle takes at least seven years. A 1% output swing requires at least eleven. At Aiyagari's benchmark discount factor, capital share and depreciation, these lower bounds rise to thirteen and eighteen years. The annual bounds hold for any finite, irreducible and aperiodic earnings chain with a stationary labor distribution, when households cannot borrow. They also apply when capital approaches a nonconstant periodic pattern. Longer cycles in the annual range remain an open question. The proofs for the four-state economy and for the annual bounds are computer-assisted. This is Paper 1 of the series "Uniqueness and Dynamics in the Aiyagari Model", which has three papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed.
+Can capital fluctuate permanently when the stationary equilibrium is unique? We construct a four-state Aiyagari economy with a unique stationary equilibrium and a two-cycle in which capital rises by 51.25% and output by 0.30%. Paper 3 of the series certifies a second cycle in the same economy, with a 53.94% capital increase. This economy thus has one stationary equilibrium and at least two distinct endogenous cycles. A unique steady state and a capital ratio above 1.5 coexist under small changes in primitives, including full support of the earnings process. A separate construction attains any prescribed capital ratio. All examples use extreme parameters and are not calibrations. For annual discount factors of .94 to .99, risk aversion of 1 to 5, capital shares of .25 to .40 and depreciation of .04 to .12, a nonconstant cycle takes at least seven years. A 1% output swing requires at least eleven. At Aiyagari's benchmark discount factor, capital share and depreciation, these lower bounds rise to thirteen and eighteen years. The annual bounds hold for any finite, irreducible and aperiodic earnings chain with a stationary labor distribution, when households cannot borrow. They also apply when capital approaches a nonconstant periodic pattern. Longer cycles in the annual range remain an open question. The proofs for the four-state economy and for the annual bounds are computer-assisted. This is Paper 1 of the series "Uniqueness and Dynamics in the Aiyagari Model", which has four papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed.
 
 ## Results and their status
 
@@ -64,9 +65,9 @@ See the section of that name in the paper.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.
 
-## Changes from Version 1.1
+## Changes from Version 1.2
 
-Section 15 and Theorem 10 are new: a four-state economy with a unique stationary equilibrium and a cycle that moves capital by more than half. Section 14 is new and raises the lower bounds of Theorem 5 for a 1% output swing from nine to eleven years in the full annual range and from fifteen to eighteen at the benchmark. It also adds restrictions that hold at every duration under logarithmic utility, and tests for the sign of the stationary return. Sections 13.3 and 13.4 with Theorem 9 extend the local results to restricted classes of random earnings transitions during a saving spell. No theorem is renumbered.
+Version 1.2 added Section 15 with Theorem 10 (the four-state economy), Section 14 (higher lower bounds for a 1% output swing, restrictions at every duration and tests for the sign of the stationary return) and Sections 13.3 and 13.4 with Theorem 9 (random earnings during a saving spell). Version 1.3 names Paper 4 of the series and changes nothing else.
 
 ## Licence
 
@@ -74,6 +75,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model.* Version 1.2, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672721 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence.
+Atashbar, T. (2026). *A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model.* Version 1.3, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672721 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
