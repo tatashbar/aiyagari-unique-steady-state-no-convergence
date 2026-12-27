@@ -1,8 +1,7 @@
 # A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model
 
 Tohid Atashbar. Version 1.4, 27 December 2026. Not yet peer reviewed.
-Version 1.4: DOI (to come)
-DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25695680
+DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.4: https://doi.org/10.5281/zenodo.25699739
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
