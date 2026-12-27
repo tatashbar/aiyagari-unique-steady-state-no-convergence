@@ -1,0 +1,14 @@
+# python3 code/certificates/phase_audit.py
+Beta lower .94 alpha lower .25 delta upper .12
+Period 2 upper ratio in millionths 324419
+Period 3 upper ratio in millionths 542014
+Period 4 upper ratio in millionths 808083
+Beta lower .96 alpha lower .36 delta upper .08
+Period 2 upper ratio in millionths 165670
+Period 3 upper ratio in millionths 262412
+Period 4 upper ratio in millionths 371532
+Period 5 upper ratio in millionths 495395
+Period 6 upper ratio in millionths 637152
+Period 7 upper ratio in millionths 800164
+Period 8 upper ratio in millionths 990042
+PASS independent phase comparison

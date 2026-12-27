@@ -1,0 +1,18 @@
+# python3 code/certificates/annual_audit.py
+Strict upper bounds in thousandths of a percentage point
+Parameters .94 .25 .12 lower gamma 1 periods 2 to 3 [293, 598]
+Parameters .94 .25 .12 lower gamma 2 periods 2 to 5 [147, 296, 591, 900]
+Parameters .94 .25 .12 lower gamma 3 periods 2 to 6 [98, 197, 393, 596, 893]
+Parameters .94 .25 .12 lower gamma 4 periods 2 to 7 [74, 148, 294, 445, 667, 898]
+Parameters .94 .25 .12 lower gamma 5 periods 2 to 8 [59, 118, 235, 355, 532, 716, 954]
+Parameters .96 .30 .08 lower gamma 1 periods 2 to 5 [119, 239, 478, 727]
+Parameters .96 .30 .08 lower gamma 2 periods 2 to 8 [60, 119, 238, 359, 539, 724, 967]
+Parameters .96 .30 .08 lower gamma 3 periods 2 to 9 [40, 80, 158, 239, 358, 480, 640, 805]
+Parameters .96 .30 .08 lower gamma 4 periods 2 to 11 [30, 60, 119, 179, 268, 359, 478, 601, 751, 907]
+Parameters .96 .30 .08 lower gamma 5 periods 2 to 12 [24, 48, 95, 143, 214, 286, 382, 479, 599, 722, 867]
+Parameters .96 .36 .08 lower gamma 1 periods 2 to 6 [107, 216, 431, 654, 983]
+Parameters .96 .36 .08 lower gamma 2 periods 2 to 8 [54, 108, 214, 324, 486, 652, 871]
+Parameters .96 .36 .08 lower gamma 3 periods 2 to 10 [36, 72, 143, 215, 323, 432, 577, 725, 907]
+Parameters .96 .36 .08 lower gamma 4 periods 2 to 12 [27, 54, 107, 161, 241, 323, 431, 541, 677, 817, 981]
+Parameters .96 .36 .08 lower gamma 5 periods 2 to 13 [22, 43, 86, 129, 193, 258, 344, 432, 540, 651, 781, 916]
+PASS independent annual verification

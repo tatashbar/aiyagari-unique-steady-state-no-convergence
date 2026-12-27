@@ -1,0 +1,6 @@
+# python3 code/certificates/ratio_second.py
+9 101 .94 .25 .12 Counter({'boxes': 37415, 'tests': 758, 'pass': 436, 'draw': 87})
+10 101 .94 .25 .12 Counter({'boxes': 44151, 'tests': 848, 'pass': 493, 'draw': 75})
+11 101 .94 .25 .12 Counter({'boxes': 25198, 'tests': 574, 'pass': 361, 'draw': 67})
+12 101 .94 .25 .12 Counter({'boxes': 8789, 'tests': 370, 'pass': 230, 'draw': 61})
+PASS period-specific capital-output ratio exclusions

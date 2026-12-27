@@ -1,8 +1,22 @@
-# python3 code/verify.py
+# python3 code/verify.py --jobs 4 --record
 sign PASS: benchmark derivatives verified by recurrence
 audit_local PASS. b* = 329105459/2829684000 alternating slope = -707421/1394972 common response = -699398057/47429048000
 cycle PASS: strict self-map and contraction, feasible interior spells, ratio in (1.00638,1.00639)
 unique PASS: unique stationary clearing at 1/4 for every b in [0.11628,0.11631].
 twenty_certificate PASS
 amplitudes PASS: aggregate percentage changes in both examples
-All six checks passed.
+annual .96 .36 .08 5 p=2..13 [22, 43, 86, 129, 194, 259, 346, 434, 543, 655, 786, 922]
+annual_audit PASS independent annual verification
+phase PASS signed phase and trough tests
+phase_audit PASS independent phase comparison
+six PASS 3220 six-year infeasibility certificates
+capital_output PASS trough capital-output restrictions
+Six_matrix_audit PASS 3220 independent affine row combinations
+FourierAudit PASS constants in deterministic spell nonbifurcation proof
+SpellLong PASS all periods for the six subregions of the local spell theorem
+Spell38 PASS local spell result for every fixed period through curvature 3.8
+IndependentSpell PASS independent point-value reconstruction of all local spell bounds
+additional_regions Period 11 threshold code 101 bounds 24/25 3/10 1/10 parameter leaves 307 capital boxes visited 4220
+phase_extrema_audit PASS separate simultaneous extrema verification
+runenv PASS simultaneous phase bounds
+All twenty checks passed.

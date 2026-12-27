@@ -1,0 +1,2 @@
+# python3 code/certificates/ratio_duration.py 3 10
+Period 10 threshold code 101 bounds 47/50 1/4 3/25 parameter leaves 498 capital boxes visited 16593

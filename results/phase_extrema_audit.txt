@@ -1,0 +1,13 @@
+# python3 code/certificates/phase_extrema_audit.py
+Period 5 threshold code 0 bounds 47/50 1/4 3/25 parameter leaves 256 capital boxes visited 864
+Period 6 threshold code 0 bounds 47/50 1/4 3/25 parameter leaves 261 capital boxes visited 1257
+Period 7 threshold code 101 bounds 47/50 1/4 3/25 parameter leaves 256 capital boxes visited 678
+Period 8 threshold code 101 bounds 47/50 1/4 3/25 parameter leaves 373 capital boxes visited 6319
+Period 9 threshold code 0 bounds 24/25 9/25 2/25 parameter leaves 256 capital boxes visited 1568
+Period 10 threshold code 0 bounds 24/25 9/25 2/25 parameter leaves 256 capital boxes visited 1764
+Period 11 threshold code 0 bounds 24/25 9/25 2/25 parameter leaves 256 capital boxes visited 1964
+Period 12 threshold code 0 bounds 24/25 9/25 2/25 parameter leaves 257 capital boxes visited 2677
+Period 13 threshold code 101 bounds 24/25 9/25 2/25 parameter leaves 256 capital boxes visited 1968
+Period 14 threshold code 101 bounds 24/25 9/25 2/25 parameter leaves 288 capital boxes visited 4955
+Period 7 threshold code 401 bounds 47/50 1/4 3/25 parameter leaves 269 capital boxes visited 2120
+PASS separate simultaneous extrema verification

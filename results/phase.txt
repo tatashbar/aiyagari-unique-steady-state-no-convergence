@@ -1,0 +1,16 @@
+# python3 code/certificates/phase.py
+.94 .25 .12 periods [2, 3, 4] any amplitude max ratio <= 812062 millionths
+.96 .36 .08 periods [2, 3, 4, 5, 6, 7, 8] any amplitude max ratio <= 993919 millionths
+.94 .25 .12 periods [5] 1% threshold max ratio <= 727091 millionths
+.94 .25 .08 periods [7] 1% threshold max ratio <= 907622 millionths
+.96 .25 .10 periods [7] 1% threshold max ratio <= 894570 millionths
+.98 .25 .12 periods [7] 1% threshold max ratio <= 894610 millionths
+.94 .25 .06 periods [7, 8] 1% threshold max ratio <= 908711 millionths
+.96 .25 .08 periods [7, 8] 1% threshold max ratio <= 892660 millionths
+.98 .25 .10 periods [7, 8] 1% threshold max ratio <= 890469 millionths
+.94 .35 .08 periods [7, 8] 1% threshold max ratio <= 920382 millionths
+.95 .30 .08 periods [7, 8] 1% threshold max ratio <= 904895 millionths
+.96 .35 .10 periods [7, 8] 1% threshold max ratio <= 896531 millionths
+.98 .35 .12 periods [7, 8] 1% threshold max ratio <= 885688 millionths
+.94 .25 .12 periods [6] 1% threshold max ratio <= 992353 millionths
+PASS signed phase and trough tests

@@ -1,0 +1,9 @@
+# python3 code/certificates/additional_regions.py
+Period 9 threshold code 101 bounds 24/25 1/4 3/25 parameter leaves 345 capital boxes visited 4583
+Period 9 threshold code 101 bounds 47/50 7/20 3/25 parameter leaves 280 capital boxes visited 2174
+Period 9 threshold code 101 bounds 47/50 1/4 1/10 parameter leaves 385 capital boxes visited 6452
+Period 10 threshold code 101 bounds 47/50 1/4 2/25 parameter leaves 309 capital boxes visited 4349
+Period 10 threshold code 101 bounds 24/25 1/4 2/25 parameter leaves 256 capital boxes visited 927
+Period 10 threshold code 101 bounds 24/25 3/10 1/10 parameter leaves 256 capital boxes visited 1103
+Period 11 threshold code 101 bounds 24/25 1/4 2/25 parameter leaves 261 capital boxes visited 1584
+Period 11 threshold code 101 bounds 24/25 3/10 1/10 parameter leaves 307 capital boxes visited 4220

@@ -1,0 +1,2 @@
+# python3 code/certificates/FourierAudit.py
+PASS constants in deterministic spell nonbifurcation proof

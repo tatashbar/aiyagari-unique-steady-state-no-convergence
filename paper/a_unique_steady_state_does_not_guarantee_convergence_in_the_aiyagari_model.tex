@@ -10,10 +10,13 @@
 \urlstyle{tt}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\m}{\mathfrak m}
 \newcommand{\prog}[1]{\expandafter\nolinkurl\expandafter{\detokenize{#1}}}
 \allowdisplaybreaks[1]
+\AtBeginDocument{\lefthyphenmin=2 \righthyphenmin=3 }
+\hyphenation{Aiyagari econ-o-my econ-o-mies}
 \makeatletter
 \renewcommand{\@fnsymbol}[1]{\ensuremath{\ifcase#1\or *\or \dagger\or \ddagger\else\@ctrerr\fi}}
 \makeatother
@@ -26,23 +29,36 @@ Paper~3, \emph{Stationary Uniqueness, Dynamic Determinacy, and Global Convergenc
 A Unique Steady State Does Not Guarantee\\ Convergence in the Aiyagari Model}
 \author{Tohid Atashbar\thanks{ORCID 0009-0006-9907-2777. The views expressed in this paper are those of the
 author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.0, 26 December 2026\\[1.2ex] {\normalsize This is ongoing work. For the most recent version, check
+\date{Version 1.1, 26 December 2026\\[1.2ex] {\normalsize This is ongoing work. For the most recent version, check
 \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}.}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-\noindent Can capital fluctuate forever when the economy has a unique steady state and faces no aggregate shocks? We construct an Aiyagari economy in which capital and the joint distribution of wealth and labor productivity repeat every two dates. A computer-assisted proof establishes that the same economy has exactly one stationary competitive equilibrium. Both properties persist on an open set that includes strictly positive transition matrices. Households share CRRA preferences, save in a continuous asset, and face an aperiodic labor process whose cross-sectional distribution never changes. The timing of returns changes the cost of financing a predictable decline in earnings. Saving by households entering that decline sustains the anticipated price sequence. A separate analytical construction delivers any prescribed capital ratio above one. In one example, capital rises twentyfold and consumption rises by 12.16\%, while output rises by only 0.15\%. The examples use steep discounting and negative net returns. Whether comparable cycles occur under empirically plausible parameters remains open. This is Paper~1 of the series ``Uniqueness and Dynamics in the Aiyagari Model'', which has three papers; the footnote on page~1 lists them with their repositories. The paper has not yet been peer reviewed.
+\noindent How quickly can the Aiyagari economy cycle without aggregate shocks? One five-state economy has both a unique stationary equilibrium and a robust two-cycle. A separate construction attains any prescribed ratio of peak to trough capital. Both use extreme parameters. For annual discount factors of $.94$--$.99$, risk aversion of $1$--$5$, capital shares of $.25$--$.40$ and depreciation of $.04$--$.12$, we give a computer-assisted proof that a nonconstant cycle takes at least seven years. A $1\%$ output swing requires at least nine. At Aiyagari's benchmark discount factor, capital share and depreciation, these lower bounds rise to thirteen and fifteen years. The bounds hold for any finite, irreducible and aperiodic earnings chain with a stationary labor distribution, when households cannot borrow. They also apply when capital approaches a nonconstant periodic pattern. Longer cycles in the annual range remain an open question. This is Paper~1 of the series ``Uniqueness and Dynamics in the Aiyagari Model'', which has three papers; the footnote on page~1 lists them with their repositories. The paper has not yet been peer reviewed.
 \end{abstract}
 
-\noindent\textbf{JEL:} D52, E21, E32. \quad \textbf{Keywords:} incomplete markets, Aiyagari model, precautionary saving, equilibrium dynamics, two-cycles.
+\noindent\textbf{JEL:} D52, E21, E32. \quad \textbf{Keywords:} incomplete markets, Aiyagari model, equilibrium dynamics, two-cycles, cycle duration, output volatility.
 
 \section{Introduction}
 A common way to study a policy change is to find the new steady state and compute a transition toward it. Does the existence of just one steady state justify imposing convergence as a terminal condition? This paper gives a counterexample in the one-asset production economy of Aiyagari (1994). With fixed preferences, technology and labor risk, the economy can alternate forever between two distinct capital stocks.
 
 The construction exploits a difference between the questions posed by a steady state and a cycle. At constant prices, one asks how much wealth households hold on average. At alternating prices, one must also ask \emph{when} households choose to hold it. Households approaching a low-income spell face different costs of moving goods across dates depending on which return arrives first. Even though the same fraction of households enters the spell every date, their savings can differ sharply across dates.
-\subsection{Two results}
+
+\paragraph{How to read the annual bounds.} We also ask how short a cycle can be at annual parameters. The full range has discount factor $\beta\in[.94,.99]$, relative risk aversion $\gamma\in[1,5]$, capital share $\alpha\in[.25,.40]$ and depreciation $\delta\in[.04,.12]$. The entries below are lower bounds on the period in years. Output amplitude is peak output divided by trough output, minus one. In a nonconstant cycle capital itself changes.
+\begin{center}\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Annual parameters & Any nonconstant cycle & At least $1\%$ in output\\
+\midrule
+Full range & 7 & 9\\
+Also $\beta\ge.96,\ \alpha\ge.36,\ \delta\le.08$ & 13 & 15\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent Theorem~\ref{annualmain} rules out shorter periods. It does not assert that a cycle exists at a threshold. Proposition~\ref{asymptotic} covers paths that approach a cycle without reaching it at a finite date.
+\subsection{Existence and limits on duration}
 Write $K_t$ for aggregate capital and $\mu_t$ for the joint distribution of assets and labor productivity. A two-cycle has $(K_{t+2},\mu_{t+2})=(K_t,\mu_t)$ at every date, with distinct capital stocks $K_L<K_H$. The phases label realized prices. No exogenous variable alternates between phases.
 
 \begin{theorem}[Prescribed amplitude]\label{main}
@@ -52,6 +68,8 @@ For every $M>1$ there is a five-state economy with a competitive two-cycle havin
 \begin{theorem}[Unique steady state and a cycle; computer-assisted]\label{unique}
 Each economy in an open set of five-state economies has both a unique stationary competitive equilibrium and a nonconstant competitive two-cycle. The set includes economies with strictly positive transition matrices. In the specified base economy the stationary gross return is $1/4$ and $1.00638<K_H/K_L<1.00639$.
 \end{theorem}
+
+\paragraph{Annual restrictions.} Theorem~\ref{annualmain} excludes a $1\%$ output cycle lasting two through eight years throughout the full annual range. Even at seven years, a cycle must move output by less than $0.25\%$. The argument uses no assumption on stationary uniqueness. At the original annual benchmark every nonconstant cycle takes at least thirteen years, and one reaching the $1\%$ threshold takes at least fifteen. Section~\ref{sec:spells} returns to the construction mechanism and studies local bifurcations over longer periods.
 
 Theorem~\ref{unique} rules out an explanation based on transitions between steady states. It also shows that stationary uniqueness does not imply global convergence in this model. A bounded equilibrium path alternating between distinct capital stocks cannot converge. Since the asset mean distinguishes the phases, the distributions cannot converge in first Wasserstein distance either.
 
@@ -63,12 +81,14 @@ A household moves through four successive labor states before returning to the f
 The proof of Theorem~\ref{main} uses this observation to solve for earnings that support two prescribed capital levels. The proof of Theorem~\ref{unique} takes the reverse approach. Starting with a known steady state, it varies the response to alternating prices, verifies an actual two-cycle, and excludes other stationary prices over the full return domain. The last step requires accounting for changes in the dates on which the borrowing constraint binds. A separate argument allows perturbations that create entirely new labor histories.
 \section{Related literature}
 \paragraph{Stationary saving.}
-Aiyagari (1994) studies how uninsured labor risk and a borrowing constraint affect aggregate saving and the wealth distribution. A central question in that environment is whether the stationary asset supply schedule intersects capital demand only once. A\c{c}\i{}kg\"oz (2018) establishes stationary existence under broad conditions and gives an example of multiplicity. Light (2020) proves uniqueness under a restriction on technology and relative risk aversion at most one. The examples here have relative risk aversion above one. Their stationary uniqueness, when claimed, follows from a direct global argument.
+Aiyagari (1994) studies how uninsured earnings risk and borrowing constraints shape saving and the wealth distribution. A\c{c}\i{}kg\"oz (2018) establishes stationary existence under broad conditions and gives an example of multiplicity. Light (2020) proves uniqueness under a technology restriction and relative risk aversion at most one. Our examples have higher risk aversion. We prove stationary uniqueness directly for the small cycle.
 
-Walsh and Young (2024) compute transitions between distinct steady states under unchanged fundamentals. Walsh (2026) constructs an economy with at least three steady states analytically. Liu and Tian (2026, Theorem~1) use certified policy bounds in a two-income-state economy to establish at least three stationary equilibria and to rule out stationary equilibria with nonpositive net returns. Atashbar (2026a) constructs economies with $n\ge3$ income states and at least $2n-3$ positive-return steady states. These results concern how many constant prices clear the market. Theorem~\ref{unique} shows that even when only one constant price clears, two distinct prices can clear in alternation.
+Walsh and Young (2024) compute transitions between steady states under unchanged fundamentals. Walsh (2026) constructs at least three steady states analytically. With two earnings states, Liu and Tian (2026, Theorem~1) certify at least three stationary equilibria and exclude all with nonpositive net returns. Atashbar (2026a) obtains at least $2n-3$ positive-return steady states with $n\ge3$ income states. Here Theorem~\ref{unique} asks whether prices can alternate when only one constant price clears.
 
 \paragraph{Transitions and recurrent paths.}
-A close comparison in the one-sector model is Huggett (1997). The numerical experiment described in Huggett (1995, Section~4) begins with the steady-state capital stock and a different distribution of wealth. Capital overshoots and undershoots along a transition computed with a distant terminal steady state. This experiment shows why capital alone can be a poor description of initial conditions. Here the distribution itself returns after two steps. A household that enters the first labor state two dates later faces exactly the same continuation problem. No terminal condition brings the economy to a steady state. In a continuous-time setting, H\"ofer and H\"ofer (2026) study existence of time-dependent equilibria from general initial distributions. The question here concerns a particular long-run behavior of discrete-time equilibria.
+In the one-sector model of Huggett (1997), initial wealth dispersion matters even at steady-state capital. In the experiment in Huggett (1995, Section~4), capital overshoots and undershoots along a transition to a distant terminal steady state. Here the whole distribution returns after two dates. Each returning household state faces the same continuation problem, with no imposed terminal condition. H\"ofer and H\"ofer (2026) study existence from general initial distributions in continuous time. We study long-run recurrence in discrete time.
+
+\paragraph{Annual horizons.} We take the model period to be a year. Baxter and King (1995) design their filter to isolate fluctuations that last two through eight years. This range motivates the duration comparisons. Exact recurrence of an equilibrium is a stronger requirement than having power at a particular frequency. The results apply to the entire orbit. They do not bound the high-frequency components of longer paths.
 
 \paragraph{Earlier mechanisms for cycles.}
 As Huggett (1995, p.~11) describes it, the example of Bewley (1986) offsets two groups whose individual labor endowments alternate deterministically. In the present construction the labor chain has possible return times of four and five. Its productivity marginal is constant, and the two-cycle survives perturbations under which every labor state can follow every other. Thus the period of aggregate capital cannot be read off the period of the labor chain.
@@ -79,9 +99,7 @@ The second is the exchange economy of Calvet (2001), with constant absolute risk
 
 The coexistence of a unique steady state and a cycle is therefore not new as such. The present economy differs from both models. All households have the same CRRA preferences and receive the same return on wealth at a given date, production is Cobb--Douglas, borrowing is excluded, and risk enters through earnings. Capital and the joint distribution of wealth and productivity repeat together. The contribution is to establish this exact recurrence in the Aiyagari model with aperiodic labor risk, and to establish that in this model it can coexist robustly with a single steady state.
 
-\paragraph{The other papers of the series.}
-Atashbar (2026b), Paper~2 of the series, studies a different calibration of the five-state economy and shows that paths which start from the stationary joint distribution itself can return to it or approach opposite phases of a two-cycle. Atashbar (2026c), Paper~3 of the series, separates stationary uniqueness, dynamic determinacy and global convergence. It uses Theorem~\ref{unique} of this paper and shows that the same economy also has distinct transitions from its stationary law back to its steady state.
-
+\paragraph{The other papers of the series.} Existence of a cycle does not establish multiplicity from a given distribution. Atashbar (2026b, Theorem~1), Paper~2 of the series, constructs transitions from one stationary law toward opposite phases of a two-cycle. Under different, annual parameters, Theorem~7 of that paper excludes every departure from the stationary law of a two-state economy. Atashbar (2026c, Theorems~20 and~22), Paper~3 of the series, shows that the example in Theorem~\ref{unique} also admits a continuum of paths returning to its steady state from that very distribution. These results concern the choice of a path. Our duration bounds apply to any periodic equilibrium, regardless of how many paths are available from the initial law.
 \section{The economy and the labor process}\label{model}
 A unit mass of infinitely lived households takes the deterministic price sequence as given. Productivity is idiosyncratic. There is no aggregate innovation. The firm has constant returns to scale, $F(K,N)=AK^\alpha N^{1-\alpha}$, with $A>0$, $0<\alpha<1$ and undepreciated fraction $d=1-\delta\in[0,1)$. At unit effective labor its competitive gross return and wage are
 \[
@@ -92,7 +110,7 @@ The net interest rate is $R-1$. Given assets $a_0$ and state $i_0$, a household 
  \E\sum_{t\ge0}\beta^t\frac{c_t^{1-\gamma}}{1-\gamma},
  \qquad c_t+a_{t+1}=R_ta_t+w_t\ell_{i_t},\quad c_t>0,\quad a_{t+1}\ge0 .
 \]
-Write $u(c)=c^{1-\gamma}/(1-\gamma)$. Here $0<\beta<1$, $\gamma>1$, and $\ell_i>0$. Any nonnegative real asset holding is available. The finite-state Markov transition matrix $P$ has invariant probability vector $\pi$, with $\sum_i\pi_i\ell_i=1$. The initial productivity marginal is $\pi$. Throughout, nearby primitives vary in the relative Euclidean topology with stochastic rows and labor normalization maintained.
+Write $u(c)=c^{1-\gamma}/(1-\gamma)$. Here $0<\beta<1$, $\gamma>1$, and $\ell_i>0$. For the annual restrictions we also admit $\gamma=1$ with $u(c)=\log c$. Any nonnegative real asset holding is available. The finite-state Markov transition matrix $P$ has invariant probability vector $\pi$, with $\sum_i\pi_i\ell_i=1$. The initial productivity marginal is $\pi$. Throughout, nearby primitives vary in the relative Euclidean topology with stochastic rows and labor normalization maintained.
 
 \paragraph{Equilibrium.} Write $s_t(a,i)$ for optimal saving at the anticipated prices. A competitive equilibrium requires competitive factor pricing, optimal household plans, and, for every Borel set $D\subseteq[0,\infty)$,
 \[
@@ -439,8 +457,719 @@ where $q,m$ are the limits of the corresponding coefficients. At a zero-saving s
 The probability that the previous five edges contain an edge absent at the base tends to zero. Indeed it is bounded by five times the largest row probability assigned to such edges. Every remaining five-edge history has a zero-saving state among the five dates before the present. Starting at its last zero saving, propagate the preceding difference quotients forward along the finitely many possible histories. Their probabilities converge to the base probabilities. The omitted histories contribute a vanishing amount by the uniform bound. Hence the quotient of mean wealth tends to the base derivative of mean wealth. The product rule now gives \eqref{eq:9} and Section~\ref{steady} gives its positive sign.
 
 Two distinct roots at the same nearby primitives would have zero difference quotient, contradicting \eqref{eq:9} along any such sequence. This proves local uniqueness, and localization gives global stationary uniqueness. Intersecting the neighborhood with the one in Lemma~\ref{rob} proves Theorem~\ref{unique}. In particular, mixing each base transition row with an arbitrarily small positive weight on the uniform distribution gives a full-support matrix in this intersection after normalizing labor.
-\section{Economic implications and limits}
-The two examples answer different questions. The large one shows what can happen to investment and consumption when a predictable fall in earnings interacts with sharply changing returns. The small one isolates the logical content of steady-state uniqueness. Table~\ref{tab:amp} reports amplitudes using the low-capital phase as the denominator.
+
+\section{A duration restriction on annual output cycles}\label{annual}
+This section includes logarithmic utility at $\gamma=1$. Let $Y_t=AK_t^\alpha$ and $C_t$ denote aggregate output and consumption. Measure a cycle's amplitude by $Y_{\max}/Y_{\min}-1$. Allow any finite irreducible aperiodic labor chain with positive productivities and stationary cross-sectional marginal, as in Section~\ref{model}. We call such a chain admissible. A period $p$ means that the capital stock and joint distribution both repeat after $p$ dates. We require capital to be nonconstant. These restrictions use no regeneration of wealth and impose no particular transition graph.
+
+\begin{theorem}[Duration and amplitude; computer-assisted]\label{duration}
+For $\beta\ge .94$, $\alpha\ge .25$, $\delta\le .12$ and $\gamma\ge1$, a two-year cycle has output amplitude below $0.294\%$ and a three-year cycle below $0.600\%$. More generally, the table lists certified upper durations for exclusion of output amplitude at least $1\%$. Each entry covers every integer period from two through the displayed value.
+\begin{center}\normalfont
+\begin{tabular}{lrrrrr}
+\toprule
+Lower bound on $\gamma$&1&2&3&4&5\\\midrule
+$\beta\ge.94,\ \alpha\ge.25,\ \delta\le.12$&3&5&6&7&8\\
+$\beta\ge.96,\ \alpha\ge.30,\ \delta\le.08$&5&8&9&11&12\\
+$\beta\ge.96,\ \alpha\ge.36,\ \delta\le.08$&6&8&10&12&13\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+These bounds use only the aggregate growth restriction. Section~\ref{annualphase} strengthens several entries. These exclusions hold independently of stationary uniqueness and the stationary interest rate. The entries need not be sharp. They do not establish existence at longer durations.
+
+\begin{proof}
+Additional saving now and consumption of its proceeds next period gives $c_t^{-\gamma}\ge\beta R_{t+1}\E_t c_{t+1}^{-\gamma}$. By conditional Jensen and aggregation,
+\[
+ C_{t+1}\ge G_{t+1} C_t,\qquad G_j=(\beta R_j)^{1/\gamma}.
+\]
+At a trough $k$ of capital the budget gives $C_{k-1}\ge Y_k-\delta K_k\ge C_k>0$. Hence $G_k\le1$. The return is largest there, so $\beta R_j\le1$ at every date.
+
+Normalize $X_t=Y_t/Y_{\max}$, $v_t=X_{t+1}-X_t$ and $D=1-\min X_t$. Write $R=R_{t+1}$, $G=G_{t+1}$, $s=R-1$. The aggregate budgets imply
+\[
+ K_{t+2}-K_{t+1}\le (1-G)(Y_{t+1}-\delta K_{t+1})+
+ G\big[Y_{t+1}-Y_t+d(K_{t+1}-K_t)\big].
+\]
+Multiply by $Y'(K_{t+1})/Y_{\max}$ and apply the two tangent inequalities for concave output at $K_{t+1}$. This gives
+\[
+ v_{t+1}\le GRv_t+(1-G)(s+(1-\alpha)\delta)X_{t+1}.
+\]
+The bound constrains how quickly output growth can recover after a decline.
+
+For a parameter region let $\beta_0,\alpha_0,g$ be lower bounds on $\beta,\alpha,\gamma$, and $\delta_0$ an upper bound on depreciation. Set $e=(1-\alpha_0)\delta_0$, $h_*=1/\beta_0-1$. Suppose all $s$ belong to $[l,h]\subseteq[-\delta_0,h_*]$, $l<h_*$. Put $y=\beta_0(1+l)$ and choose $0<z\le y^{1/g}$. The chord bound on $x^{1/g}$ between $y$ and 1 gives $1-G\le (1-z)(1-\beta_0 R)/(1-y)$. Consequently
+\begin{align*}
+ v_{t+1}&\le F(v_t),\quad F(v)=\max\{(1+l)zv,(1+h)v\}+H,\\
+ H&=\frac{1-z}{1-y}\max_{l\le s\le h}\big[(1-\beta_0(1+s))(s+e)\big]_+ .
+\end{align*}
+The quadratic maximizer before taking the positive part is $(h_*-e)/2$ clipped to $[l,h]$.
+
+Start at an output peak and consider the $p$ successive increments $v_0,\ldots,v_{p-1}$ summing to zero. Define $u_{j+1}=F(u_j)$ for $0\le j<p-1$ with $\sum_{j=0}^{p-1}u_j=0$. A unique starting value exists because the sum varies continuously and strictly increasingly from $-\infty$ to $+\infty$. Once $v_j\le u_j$, monotonicity ensures this inequality at all later indices in the list. Thus every prefix sum of $v-u$ is nonnegative, by the zero total. It follows that
+\[
+ D\le -\min_{0\le k\le p}\sum_{j=0}^{k-1}u_j .
+\]
+The sequence $u$ is nondecreasing since its recurrence is increasing and $F(0)\ge0$ with zero sum over the orbit segment. In particular the right side is minus the sum of the negative terms. When $H=0$ this bound vanishes.
+
+First take $[l,h]=[-\delta_0,h_*]$, obtaining $D\le D_0<1$ in every calculation used here. To sharpen this, partition the same interval into bins $[L,U]$ of width at most $.005$ and consider the bin containing the maximum net return. Since $R_t-d$ is proportional to $Y_t^{-(1-\alpha)/\alpha}$ and $(1-\alpha)/\alpha\le3$, all returns satisfy
+\[
+ (L+\delta_0)(1-D_0)^3-\delta_0\le s\le U .
+\]
+Indeed, the minimum rental is at least the maximum rental times $(1-D_0)^3$. Subtracting $\delta$ from this estimate gives the asserted lower bound. Repeat the comparison on each refined interval and take the largest bound across bins.
+
+The verifier \prog{code/certificates/annual.py} chooses $z$ by integer bisection on a lattice of mesh $10^{-9}$, using exact powers. For $H>0$ it divides $u$ by $H$, tries every possible length of the initial nonpositive segment, solves the resulting affine zero-sum equation and checks the recurrence and signs by rational arithmetic. It converts each certified bound on $D$ into an amplitude bound $D/(1-D)$ and checks the table, including every intermediate period. The bounds apply to the continuous household problem and involve no wealth or labor grid.
+\end{proof}
+
+\section{When no short cycle can clear the market}\label{annualphase}
+The aggregate Euler inequality leaves open whether individual savings can actually support the growth rates it allows. We now compare the wealth distributions at adjacent dates, matching households by labor state. At given prices an additional unit of wealth cannot produce more than a controlled amount of additional saving. The only other source of a gap between dates is the change in the saving rule itself. A cycle requires the change in this rule to be large enough to reverse the aggregate wealth difference.
+
+\begin{theorem}[Annual exclusions; computer-assisted]\label{excl}
+Suppose $\beta\in[.94,.99]$, $\gamma\in[1,5]$, $\alpha\in[.25,.40]$ and $\delta\in[.04,.12]$. A periodic competitive equilibrium with nonconstant capital cannot have period two, three or four. An output ratio $Y_{\max}/Y_{\min}\ge1.01$ requires a period of at least seven years. If $\beta\ge.96,\alpha\ge.36,\delta\le.08$, every nonconstant capital cycle requires a period of at least nine years, irrespective of amplitude. Additional sufficient restrictions appear in Table~\ref{tab:annual}.
+\end{theorem}
+
+\begin{table}[ht]
+\centering\small
+\caption{Exclusions obtained by comparing adjacent phases}\label{tab:annual}\smallskip
+\begin{tabular}{cccl}
+\toprule
+Minimum $\beta$&Minimum $\alpha$&Maximum $\delta$&Excluded capital cycles\\\midrule
+.94&.25&.12&Any size through 4 years, $1\%$ output through 6\\
+.96&.36&.08&Any size through 8 years\\\midrule
+.94&.25&.08&$1\%$ output through 7 years\\
+.96&.25&.10&$1\%$ output through 7 years\\
+.98&.25&.12&$1\%$ output through 7 years\\\midrule
+.94&.25&.06&$1\%$ output through 8 years\\
+.96&.25&.08&$1\%$ output through 8 years\\
+.98&.25&.10&$1\%$ output through 8 years\\
+.94&.35&.08&$1\%$ output through 8 years\\
+.95&.30&.08&$1\%$ output through 8 years\\
+.96&.35&.10&$1\%$ output through 8 years\\
+.98&.35&.12&$1\%$ output through 8 years\\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.96\linewidth}\footnotesize Each row covers all $\gamma\in[1,5]$ and every integer period from two through the stated endpoint. A $1\%$ exclusion includes equality and larger swings, relative to trough output. The rows overlap. An uncovered parameter vector can still be subject to Theorem~\ref{duration}.\end{minipage}
+\end{table}
+
+These results allow every finite positive earnings vector and every irreducible aperiodic transition law with stationary marginal. They impose no sign restriction on steady-state net returns. We prove Theorem~\ref{excl} and the table together. The argument works even when a finite wealth support cannot be identified.
+
+\subsection{A bound on the propagation of wealth differences}\label{sub:prop}
+Throughout this section date subscripts are cyclic with period $p$. Denote the consumption and saving functions of current cash $x>0$ at fixed labor state by $c_t(x)$ and $s_t(x)=x-c_t(x)$. We suppress that state. Both rules are nondecreasing by the two monotonicity arguments in Lemma~\ref{rob}.
+
+The finite-horizon rules with terminal consumption of all cash converge to the infinite-horizon rules at the given periodic prices. To see this, initial wealth on a compact set and the budget give a uniform exponential upper bound on feasible resources. The upper bound on the omitted tail after $n$ dates is zero for $\gamma>1$ and $O((n+1)\beta^n)$ for logarithmic utility. Extending any finite plan by consuming all cash thereafter gives a lower bound $-C\beta^n$ on that extension's tail, since earnings have a strictly positive minimum. Values converge uniformly on compact wealth sets. At each fixed positive cash level, the continuation is evaluated on a compact interval. Strict concavity, continuity, and the divergence of utility at zero give convergence of the unique first choices. Iteration of these optimal choices gives the infinite value by the same bounds on discounted continuation values. This argument also permits returns above one.
+
+Let $b=1/\gamma$, $e=1-b$, $G_t=(\beta R_t)^b$ and $q_t=G_t/R_t$. Define
+\[
+ J_t=1+\sum_{n\ge1}\prod_{j=1}^n q_{t+j},\qquad
+ B_t=1-1/J_t,\qquad \lambda_t=R_t B_t,
+\]
+with $1/\infty=0$. An increase in current cash by $\Delta x$ raises consumption by at least $\Delta x/J_t$, so saving as a function of incoming wealth has Lipschitz constant at most $\lambda_t$.
+
+For a proof truncate the series at the number of future dates and induct backwards. The terminal assertion is immediate. The conditional mean $\mathcal H(v)=(\E_t v^{-\gamma})^{-b}$ is increasing, homogeneous and satisfies $\mathcal H(v+h)\ge\mathcal H(v)+h$ for constant $h\ge0$. For the last inequality apply convexity of $x^{-\gamma}$ to the mixture of $v/\mathcal H(v)$ and 1 with weights proportional to $\mathcal H(v)$ and $h$. If saving rises by $\Delta s>0$, Euler equality holds for the larger choice and the Euler inequality for the smaller. Consequently
+\[
+ \Delta c\ge \frac{R_{t+1}\Delta s}{G_{t+1}J_{t+1}}
+             =\frac{\Delta s}{J_t-1}.
+\]
+This proves the bound, also immediate for unchanged saving. Pass to the limit in the finite-horizon comparisons.
+
+Bars below denote geometric means. If $\bar q<1$, then $B_t=q_{t+1}J_{t+1}/J_t$ gives $\bar\lambda=\bar G\le1$ by the trough inequality. Otherwise $\bar\lambda=\bar R\le\bar G\le1$. In the finite case comparison with geometric series gives $\min q\le B_t\le\max q$, with the upper bound automatic if $\max q\ge1$. In the divergent case $B_t=1$ throughout. Thus
+\[
+ \operatorname{range}(\log\lambda)\le(1+e)\operatorname{range}(\log R).
+\]
+Choose periodic scales $h_{t+1}/h_t=\lambda_t/\bar\lambda$ with $\min h_t=1$. The saving rule now propagates a wealth gap measured in units of $h_t$ to one in units of $h_{t+1}$ with factor at most one. The log range of $h$ is at most $p/4$ times that of $\lambda$ in logs. Indeed a sum over $j$ elements of a zero-mean list of range $d'$ is at most $j(p-j)d'/p$, by comparing the two group averages.
+
+\subsection{The change of policy at fixed cash}
+Define the following two sets of ratios for a comparison with the previous date:
+\begin{align*}
+ \kappa_t&=R_t\max_j \frac{w_j}{R_j w_{j-1}},
+ &F_t&=\kappa_t(R_{\max}/R_t)^e,\\
+ \kappa'_t&=\frac1{R_t}\max_j\frac{R_j w_{j-1}}{w_j},
+ &F'_t&=\kappa'_t(R_t/R_{\min})^e.
+\end{align*}
+Evaluating the maxima at a capital peak and trough respectively gives $\kappa_t,\kappa'_t\ge1$. At each common labor state,
+\begin{equation}\label{eq:10}
+ c_t(\kappa_t x)\le F_t c_{t-1}(x),\qquad
+ c_{t-1}(\kappa'_t x)\le F'_t c_t(x).
+\end{equation}
+For the first inequality compare finite problems with equal remaining durations. It holds at the terminal date. A violation forces $s_t(\kappa_t x)<\kappa_t s_{t-1}(x)$, so the comparison household saves strictly positively. Next cash is at most $\kappa_{t+1}$ times the comparison cash at every successor because $R_{t+1}\kappa_t=\kappa_{t+1}R_t$ and $w_{t+1}\le\kappa_{t+1}w_t$. Apply monotonicity, induction and the two Euler conditions. The identity $F_{t+1}/F_t=G_{t+1}/G_t$ gives a contradiction. For the reverse direction $R_t\kappa'_t=\kappa'_{t+1}R_{t+1}$, $w_t\le\kappa'_{t+1}w_{t+1}$ and $F'_{t+1}/F'_t=G_t/G_{t+1}$, proving the second inequality. Horizon convergence completes the argument.
+
+Since $G_t\le1$, a common lower cash slope for consumption is $m=\max(0,1-1/R_{\min})$ by geometric comparison. Any smaller nonnegative $m$ works. Write $c=c_{t-1}(x)$. We have $c\ge mx$ by taking the smaller argument to zero. Equation \eqref{eq:10} implies
+\begin{align*}
+ c_t(x)-c&\le(\kappa_t-1)(c-mx)+(F_t-\kappa_t)c,\\
+ c-c_t(x)&\le(\kappa'_t-1)(c-mx)+(F'_t-\kappa'_t)c.
+\end{align*}
+In the reverse direction the immediate bound divides the displayed right side by $F'_t\ge1$. Dropping that denominator is valid by nonnegativity.
+
+
+\subsection{From household comparisons to two signed inequalities}
+Change the goods unit so $K_{\min}=1$. Put $X=K_{\max}-1>0$, $k_t=(K_t-1)/X$, $z_t=k_t-k_{t-1}$, $a=\max z_t$ and $b_-=-\min z_t$. Here $a$ denotes a step size. We use a closed cell of parameters as in Section~\ref{annual}. Let $\alpha_0,\beta_0$ be lower bounds, $\delta_0,\gamma_1$ upper bounds, $e_1=1-1/\gamma_1$, and $[l,h]$ a common enclosure of net returns. Let $g_0$ bound $G_t$ below. With $D$ now an upper bound on the output drawdown from the preceding section, define
+\[
+ x_*=(1-D)^{-4}-1,\quad t_*=x_*/4,\quad
+ \rho=(1-\alpha_0)(h+\delta_0),\quad \eta=\rho/(1+l).
+\]
+We have $X\le x_*$ and $\alpha X\le t_*$ since $\alpha[(1-D)^{-1/\alpha}-1]$ decreases in $\alpha$ and $\alpha\ge1/4$. The absolute slopes of both factor prices on the capital interval are at most $\rho$. Hence $\operatorname{range}(\log R)\le\eta x_*$ and
+\[
+ h_t^{-1}\ge H=1-p(1+e_1)\eta x_*/4,\qquad
+ m=\max\{0,1-1/(1+l)\}.
+\]
+We use the test only if $H>0$.
+
+A bound on $\alpha(Y_t-\delta K_t)$ and a bound on $\alpha C_t$ are respectively
+\[
+ c_0=h+(1-\alpha_0)\delta_0+\max(0,h)t_*,
+ \qquad C_*=\min\left\{c_0+t_*,\frac{p c_0}{\sum_{j=0}^{p-1}g_0^j}\right\}.
+\]
+Indeed at minimum capital the first quantity to bound is $R_{\max}-1+(1-\alpha)\delta$. The slope of net output is at most $h$. The budget gives the first consumption bound. For the other, mean consumption equals mean net output, while consumption $j$ dates after its maximum is at least $g_0^j$ times that maximum. Cells with $c_0\le0$ are impossible.
+
+Define the nonnegative coefficients
+\begin{align*}
+ P&=(1-m)\rho(1+x_*),&
+ V&=\max\{0,(1-m)C_*-m\alpha_0\},\\
+ W&=\eta(1+t_*)V/\alpha_0,&
+ L&=\eta(1+t_*)(1+\eta x_*)e_1 C_*/\alpha_0 .
+\end{align*}
+Here $P$ is a scalar, distinct from the labor transition matrix. At each date couple the current and previous wealth distributions by common quantiles conditional on the same labor state. Let $U_t,N_t$ be the expectations of the positive and negative parts of current minus previous wealth divided by $Xh_t$. Then $U_t-N_t=z_t/h_t$, and
+\begin{align}
+ U_{t+1}-U_t&\le P|z_t|+V b_-+W k_t+L(1-k_t),\nonumber\\
+ N_{t+1}-N_t&\le P|z_t|+V a+W(1-k_t)+L k_t. \label{eq:11}
+\end{align}
+
+To prove \eqref{eq:11}, advance the coupled pair with the same labor draw. Rematching by quantiles weakly lowers each expected part. Indeed $(u-v)_+$ is the integral of the indicator of $v\le r<u$ over thresholds $r$, and common quantiles minimize each crossing probability. First change wealth using the current rule. Monotonicity and the scale bound imply that the existing positive and negative discrepancies each propagate by a factor at most one. It remains to bound the change of rule at the old wealth.
+
+Changing prices alters current cash through the wage and the return in opposite directions. The expected value of either signed part of the cash change is therefore at most $\rho X|z_t|(1+x_*)$, using mean labor one and mean wealth at most $1+x_*$. The saving slope in cash is at most $1-m$, giving $P$. For the change in the rule at fixed old cash $x$, recall that positive saving changes correspond to negative consumption changes. The old mean cash is $C_{t-1}+K_t$, so $\alpha\E(c-mx)\le V$. By concavity of wages and the bound on return differences,
+\begin{align*}
+ \kappa_t-1&\le X[\alpha a+\eta(1+t_*)(1-k_t)],\\
+ \kappa'_t-1&\le X[\alpha b_-+\eta(1+t_*) k_t].
+\end{align*}
+For example $w_j/w_{j-1}\le1+\alpha Xa$ and $R_t/R_j\le1+\eta X(1-k_t)$. Also
+\[
+ F_t-\kappa_t\le (1+t_*)(1+\eta x_*) e_1\eta X k_t
+\]
+by concavity of the power $e$ and $R_{\max}-R_t\le\rho Xk_t$. The primed bound has $1-k_t$ instead. Insert these estimates in the fixed-cash bounds, divide by $Xh_{t+1}$ and use $h_{t+1}\ge1$. This proves \eqref{eq:11} without a finite-support assumption on wealth.
+
+\subsection{A test for cycles of any size}
+Multiply the two inequalities \eqref{eq:11} by $1-k_t$ and $k_t$, respectively, and sum cyclically. The left side equals $\sum z_t^2/h_t$ by summation by parts. With $T=\sum |z_t|\ge2$ and $Z=\sum k_t$, we obtain
+\begin{equation}\label{eq:12}
+ H\sum z_t^2\le PT+V[Za+(p-Z)b_-]+pL+2(W-L)\sum k_t(1-k_t).
+\end{equation}
+Put weights $A_t=Z,p-Z$ at a maximizing and minimizing step respectively and zero elsewhere. They sum to $p$. Completing the square with
+\[
+ r_t=|z_t|-2/p-\frac{V(A_t-1)}{2H}
+\]
+gives the following necessary inequality when $P+V\le4H/p$:
+\begin{align*}
+ \frac{4H}{p}+H\sum r_t^2
+ &\le 2(P+V)+pL+2(W-L)_+(p-2)u(1-u)\\
+ &\quad+\frac{V^2}{4H}[Z^2+(p-Z)^2-p],\qquad Z=1+(p-2)u .
+\end{align*}
+Indeed the omitted term on the left is $(4H/p-P-V)(T-2)\ge0$. After removing one peak and one trough, Jensen bounds the remaining sum of $k_t(1-k_t)$ by $(p-2)u(1-u)$. For $p=2$ this term is zero. The right side is affine in $(u-1/2)^2$, so testing $u=0,1/2$ suffices. Dropping the sum of squares gives an exclusion of every positive amplitude whenever both right sides are below $4H/p$.
+
+For the $1\%$ test keep a lower bound on that sum. Let $j$ be a capital trough and $g_*$ a lower bound on $G_j$ obtained using the lower endpoint of the cell for the maximum net return. Concavity implies $\alpha X\ge.01$. The capital acceleration inequality at $j$ and the secant gross return of at least $1+l$ give
+\[
+ |z_j|+|z_{j+1}|\le c_*=
+ \frac{100(1-g_*)[h+(1-\alpha_0)\delta_0]}{\min\{1,g_*(1+l)\}} .
+\]
+Here $z_j\le0\le z_{j+1}$, and the net-output bound at the trough needs no slope adjustment. Thus $r_j+r_{j+1}\le c_*-4/p+V/H$. Center the indicator of these two indices by subtracting $2/p$ at every date. Its inner product with $r$ is no greater, since $\sum r_t=T-2\ge0$. Its squared norm is $2-4/p$. Cauchy--Schwarz for $p>2$ yields
+\begin{equation}\label{eq:13}
+ H\sum r_t^2\ge \frac{H}{2-4/p}\big(4/p-V/H-c_*\big)_+^2 .
+\end{equation}
+
+\subsection{Finite coverage of the parameter ranges}
+The file \prog{code/certificates/phase.py} uses exact fractions. The maximum net return is divided into equal closed cells on $[-\delta_0,1/\beta_0-1]$. Starting with the global curvature bound, each cell undergoes three rounds of the rental refinement in Section~\ref{annual}, retaining the smallest valid drawdown bound at each step. A power with exponent $1/g$ for rational $g$ is bracketed by integer powers. Lower growth bounds round down to the $10^{-9}$ lattice. Other intermediate enclosures, when rounded, use outward multiples of $10^{-10}$. A cell with $101D<1$ is discarded only in runs testing the $1\%$ target.
+
+For the unrestricted amplitude checks use 48 cells and $\gamma\in[1,5]$ directly. The largest ratio of the right side after completing squares in \eqref{eq:12} to $4H/p$ is below $.813$ for the full box through four dates and below $.994$ for the second row of Table~\ref{tab:annual} through eight dates. Separate arithmetic with 96 cells and two refinements gives bounds below $.809$ and $.991$, respectively.
+
+For the threshold checks subtract \eqref{eq:13} from the right side before computing the ratio. The five-year check uses 48 cells. The seven- and eight-year runs use 72. Each uses adjacent closed risk-aversion intervals with endpoints $1,1.2,1.4,1.6,1.8,2,2.5,3,4,5$. For six years use 256 cells and endpoints spaced by $.025$ from $1$ through $1.8$, followed by $1.9,2,2.25,2.5,3,5$. The largest resulting ratio for six years is below $.993$. All claimed exclusions use strict inequalities. The seven- and eight-year rows include the lower periods by the full-box tests. This proves Theorem~\ref{excl} and Table~\ref{tab:annual}. The next calculation provides a separate six-year check without the square completion.
+
+
+\subsection{Keeping the six dates separate}\label{sixyear}
+For $p=6$ we keep the one-sided inequalities date by date. This rules out an output ratio of $1.01$ or larger throughout the annual box. The aggregate curvature bound already covers $\gamma\ge3$. For the rest use the closed intervals with successive endpoints $1,5/4,3/2,7/4,2,3$, and 48 equal cells for the maximum net return on $[-.12,1/.94-1]$ in each interval. Use the three refinements of the return range and the signed comparison constants $P,V,W,L,H$ above. Write $[l,h]$ for the resulting interval for all net returns, $g_0$ for a lower bound on $(\beta R_t)^{1/\gamma}$, and $c_0$ for the upper bound on $\alpha(Y_t-\delta K_t)$. We discard a cell only when the output bound is strictly below the target or when $c_0\le0$, which contradicts positive mean consumption.
+
+Normalize $K_{\min}=1$, $X=K_{\max}-1$, $k_t=(K_t-1)/X$, $z_t=k_t-k_{t-1}$ as before. Since $(1+X)^\alpha\ge1.01$, concavity gives $\alpha X\ge .01$. The capital acceleration inequality in the proof of the duration bound, using a secant of output between the two preceding capital levels, gives
+\[
+ z_{t+1}\le\max\{(1+l)g_0 z_t,(1+h)z_t\}+100(1-g_0)c_0 .
+\]
+Indeed, the gross return formed with that secant is between $1+l$ and $1+h$. If the two capital levels coincide, use the derivative.
+
+Set $a=\max z_t$, $b_-=-\min z_t$. Let $w_t=z_t/h_t$ denote the signed mean discrepancy, and $u_t$ the normalized positive discrepancy, so the negative discrepancy is $u_t-w_t$. Thus $w_t$ has the sign of $z_t$ and $H|z_t|\le |w_t|\le |z_t|$. The signed comparison gives
+\begin{align*}
+ u_{t+1}-u_t &\le P|z_t|+Vb_-+W k_t+L(1-k_t),\\
+ (u_{t+1}-w_{t+1})-(u_t-w_t)&\le P|z_t|+Va+W(1-k_t)+L k_t .
+\end{align*}
+Only differences of $u$ enter these inequalities. Subtracting its minimum, we may restrict $u_t$ to $[0,24]$, since each upper increment is at most four by the verified coefficient bounds.
+
+Fix $k_0=0$, choose a date $r\ne0$ with $k_r=1$, and enumerate all assignments of weak signs of $z_t$ consistent with these extrema. Choose a maximizing index with positive sign and a minimizing index with negative sign. Ties are allowed. This gives 230 cases, each a linear feasibility problem in $k,w,u$ with bounds $[0,1]$, $[-1,1]$, $[0,24]$ respectively. A common relaxation of consecutive surviving cells within one risk-aversion interval uses the largest upper coefficients and smallest lower coefficients, rounded outwards to multiples of $10^{-8}$. In the acceleration inequality the smaller multiplier applies to a negative increment. The group sizes in \prog{code/certificates/six.json} partition the surviving cells in order. The verifier reconstructs every group and checks complete coverage.
+
+For each of the fourteen groups and each of the 230 cases, \prog{code/certificates/six.py} constructs the linear inequalities as affine expressions required to be nonpositive. It multiplies by $10^8$ and takes a supplied nonnegative integer combination. The minimum of this combination on the entire variable box is strictly positive, by exact evaluation at the endpoints chosen according to each coefficient's sign. These 3,220 contradictions cover every possible six-year cycle of the target size. A separate calculation reconstructs each affine combination from its values at zero and at the eighteen unit vectors, then checks its minimum on the box. The optional optimizer searches for multipliers only. Its numerical verdict is never used in the proof.
+
+\subsection{A restriction on the capital-output ratio}\label{sub:ky}
+The adjacent-phase method alone gives a restriction on the seven- and eight-year cases. Section~\ref{joint} will rule out both cases altogether at this amplitude. Under the full annual parameter bounds in Theorem~\ref{excl}, an orbit of amplitude at least $1\%$ must satisfy
+\[
+  \min_t K_t/Y_t < 2.75\quad(p=7),\qquad
+  \min_t K_t/Y_t < 3.50\quad(p=8).
+\]
+These are necessary conditions. They refer to the stock divided by one year's output at the trough, since $K/Y$ increases with $K$. They do not assume a stationary capital-output ratio or equate it to the value on the orbit.
+
+To verify a proposed cutoff $B$, suppose instead that $K_t/Y_t\ge B$ throughout. In a share cell $[\alpha_0,\alpha_1]$, the largest rental $r=R_{\max}-d$ is at most $\alpha_1/B$. For a maximum net return in $[s_0,h]$, discard $s_0\ge\alpha_1/B$ since $\delta>0$. Otherwise use
+\[
+ r_*=\min\{h+\delta_0,\alpha_1/B\},\qquad
+ \rho=(1-\alpha_0)r_*,\qquad
+ n_*=\alpha_0 h+(1-\alpha_0)r_* .
+\]
+At a trough $\alpha(Y-\delta K)=r-\alpha\delta\le r-\alpha_0\delta\le n_*$. Hence in the calculation of $c_0$ and $c_*$ replace $h+(1-\alpha_0)\delta_0$ by $n_*$. All remaining inequalities are unchanged. The verifier \prog{code/certificates/capital_output.py} takes the fifteen closed share cells of width $.01$ from $.25$ to $.40$, 60 return cells, and risk-aversion endpoints $1,1.2,1.5,2,2.5,3,4,5$. The maximum test ratios are below $.993$ and $.977$ respectively, contradicting the proposed lower bounds.
+
+\section{A joint bound across all phases}\label{joint}
+The preceding estimates compare two household problems at a time. Here we follow households in every phase along a common labor history. The largest and smallest savings across these households must reproduce the corresponding wealth extrema in time average. This gives two bounds on \emph{each} capital increment.
+
+\begin{theorem}[Cycles at annual frequencies; computer-assisted]\label{annualmain}
+Take the parameter box of Theorem~\ref{excl}, including arbitrary finite positive earnings and any irreducible aperiodic transition matrix with stationary labor marginal.
+\begin{enumerate}
+\item Every nonconstant capital cycle takes at least seven dates. At period seven its output amplitude is strictly below $0.25\%$. A swing of $1\%$ or more requires at least nine dates.
+\item If $\beta\ge.96$, $\alpha\ge.36$ and $\delta\le.08$, every nonconstant capital cycle takes at least thirteen dates. A swing of at least $1\%$ requires at least fifteen.
+\item The following duration bounds apply to every orbit with $Y_{\max}/Y_{\min}\ge1.01$. Each row independently suffices.
+\end{enumerate}
+\begin{center}\normalfont
+\begin{tabular}{cccr}
+\toprule
+Minimum $\beta$&Minimum $\alpha$&Maximum $\delta$&Minimum period\\\midrule
+.94&.25&.12&9\\
+.96&.25&.12&10\\
+.94&.35&.12&10\\
+.94&.25&.10&10\\
+.94&.25&.08&11\\
+.96&.25&.08&12\\
+.96&.30&.10&12\\
+.96&.36&.08&15\\\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+All bounds hold without imposing uniqueness, attraction or a sign on stationary interest. A nine-year counterexample at the target amplitude would require $\beta<.96$, $\alpha<.35$ and $\delta>.10$ simultaneously. The proof occupies the rest of this section.
+
+\subsection{Comparing a phase with all other phases at once}
+Let $r$ be the geometric mean of gross returns. Choose cyclic price units $m_j>0$ satisfying $m_j/m_{j-1}=R_j/r$. Write $b=1/\gamma$, $e=1-b$, $p_j=m_j^{-e}$, $v_j=w_j/m_j$ and $G=(\beta r)^b\le1$. Divide incoming wealth by $m_{j-1}$ and consumption and outgoing wealth by $m_j$. Denote normalized incoming wealth by $a$ and its mean by $u_j=K_j/m_{j-1}$. With productivity $\ell$, write the normalized budget as
+\[
+ d_j(a)+s_j(a)=r a+v_j\ell,\qquad d_j(a)=p_j f_j(a).
+\]
+The Euler inequality becomes $f_j(a)\le \mathcal H(f_{j+1}(s_j(a)))/G$ with equality at positive saving. Labor arguments are suppressed. Let
+\[
+ T=\max v/\min v,\qquad B=\max_j p_j/\min_j p_j,
+ \qquad q=G/r,\quad M=\frac{(1-q)_+}{B}.
+\]
+Consumption as a function of normalized cash has lower slope $M$. Indeed, the finite-horizon comparison of Section~\ref{sub:prop} now gives the reciprocal of $\sum_{k\ge0}q^k p_{j+k}/p_j$ as a lower slope in the limit. This follows from the same induction with next consumption in units $f_{j+1}=d_{j+1}/p_{j+1}$. A preliminary upper bound on the saving slope in normalized wealth is $\lambda=r(1-M)$. In particular
+\[
+ L=(\lambda-1)_+\le (r-1)_+(1-1/B).
+\]
+The use of lower or upper bounds for these constants is permitted in the corresponding directions.
+
+For any two phases $j,h$ at a common productivity,
+\[
+ f_h(Ta)\le TB f_j(a).
+\]
+For a finite horizon with only one consumption date this is the budget inequality. A violation at an earlier date forces $d_h(Ta)>T d_j(a)$ and therefore $s_h(Ta)<T s_j(a)$ since $v_h\le T v_j$. The latter inequality makes the right comparison an interior saver. Monotonicity, induction at every successor labor state, homogeneity of $\mathcal H$ and Euler equality on the right yield a contradiction. Horizon convergence gives the result. 
+The same induction at common cash $x$, using hats for policies in cash, gives $\widehat d_h(Tx)\le TB(p_h/p_j)\widehat d_j(x)$. Define $F_j=TB\max p_h/p_j$, $F'_j=TBp_j/\min p_h$. Subtracting $M(T-1)x$ at the higher cash level and then applying the argument with the phases interchanged gives, for $c=\widehat d_j(x)$,
+\begin{align*}
+ \widehat d_h(x)-c &\le (T-1)(c-Mx)+(F_j-T)c,\\
+ c-\widehat d_h(x)&\le (T-1)(c-Mx)/F'_j+(1-T/F'_j)c.
+\end{align*}
+Indeed $c+M(T-1)x\le F'_j\widehat d_h(x)$. Also $c\ge Mx$ by the slope bound near zero. We will verify separately that the actual saving slopes in normalized incoming wealth are at most one.
+
+Couple the incoming wealth laws of all dates conditional on a common productivity. Advance every phase with the same successor labor draw and relabel each by its next phase. This operation preserves all marginals. With $a_j$ the coupled wealth and $s_j$ the normalized rule in incoming wealth, monotonicity and nonexpansion give
+\begin{align*}
+ s_j(a_j)-\min_h s_h(a_h)&\le a_j-\min_h a_h+\max_h[s_j(a_j)-s_h(a_j)],\\
+ \max_h s_h(a_h)-s_j(a_j)&\le\max_h a_h-a_j+\max_h[s_h(a_j)-s_j(a_j)].
+\end{align*}
+In the last maxima first change the other phase's cash to $ra_j+v_j\ell$. This costs at most $1-M$ times the appropriate signed wage gap times $\ell$. Then use the common-cash bounds. Expected extrema telescope on averaging over successive iterations of the coupling. They are bounded by $\sum_j u_j$, so the endpoint terms vanish. Thus with $D_j=C_j/m_j$ and $V_j=(1-M)D_j-MK_{j+1}/m_j$,
+\begin{align}
+ u_{j+1}-u_j &\le (1-M)(v_j-\min v)+(T-1)V_j+(F_j-T)D_j,\nonumber\\
+ u_j-u_{j+1} &\le (1-M)(\max v-v_j)+\frac{T-1}{F'_j}V_j+(1-T/F'_j)D_j.\label{eq:14}
+\end{align}
+Only marginal laws enter this result. The coupling requires no change to household information.
+
+\subsection{Log capital and nonexpansion}
+Again put $K_{\min}=1$. For $x=\log K_{\max}>0$ define
+\[
+ k_j=\log K_j/x,\quad \theta_j=\log(R_{\max}/R_j)/x,\quad
+ Q_j=-\log m_j/(\alpha x),\quad Y_j^*=k_j+Q_j.
+\]
+Here $Y_j^*$ measures normalized log wages, distinct from output $Y_j$. Let $\theta_*$ be the arithmetic mean of $\theta$. Then
+\[
+ Q_j-Q_{j-1}=(\theta_j-\theta_*)/\alpha,\qquad
+ d_j^*=\frac{\log u_{j+1}-\log u_j}{x}=k_{j+1}-k_j+\theta_j-\theta_*.
+\]
+Suppose $[l,h]$ encloses all net returns, $[a,A]$ encloses the capital share, and $[r_0,r_1]$ the largest rental $R_{\max}-1+\delta$. Write $D$ for an output drawdown bound as in Section~\ref{annual}. If $\delta_0$ bounds depreciation above, differentiation gives
+\[
+ \frac{(1-A)r_0(1-D)^3}{1+h}\le
+ \theta'(k)=\frac{(1-\alpha)(R-1+\delta)}{R}\le\eta,
+\]
+where $\eta=(1-a)r_1/(1+l)$, or $(1-a)r_1/(1+h)$ when $r_1=h+\delta_0$ by monotonicity in the return at fixed depreciation. We verify $\eta<1$. Put $\nu=\eta/a$, $X=(1-D)^{-4}-1$, $t=X/4$. As before $K_{\max}-1\le X$ and $\alpha x\le\alpha(K_{\max}-1)\le t$. The range $Q$ of $Q_j$ is at most $Q_0^*=p\nu/4$ by the zero-mean partial sum bound. Also $m_j u_j=\exp(x[k_j-\theta_j+\theta_*])\ge1$ and $m_j u_{j+1}=K_{j+1}\ge1$.
+
+We now justify nonexpansion. If $r\le1$ this is immediate. Otherwise $\beta_0\le q<1$ since $\beta r\le1$ and $G\ge\beta r$. Write
+\[
+ H_p=\frac{p-1}{p}\frac{\sum_{i=1}^{p-1}(p-i)\beta_0^i}{\sum_{i=1}^{p-1}\beta_0^i}.
+\]
+The calculation checks, with $\gamma_1$ the cell's upper curvature,
+\begin{equation}\label{eq:15}
+ h_+(\gamma_1-1)H_p\le1-t(\nu+Q_0^*),\qquad tQ_0^*<1.
+\end{equation}
+For $1\le i<p$, use the complementary arc to obtain
+$\alpha(Q_{j+i}-Q_j)\le(p-i)\theta_*$. Thus
+\[
+ p_{j+i}/p_j-1\le e x(p-i)\theta_* /(1-tQ_0^*).
+\]
+This uses $\exp(s)-1\le s/(1-s)$ for $0\le s<1$ applied to the positive log ratio, whose denominator can be bounded using $Q_0^*$. Group the cash-slope series by residues modulo $p$. The probability weights proportional to $q^i$ on $0,\ldots,p-1$ put at most $(p-1)/p$ on positive residues. Conditional on a positive residue the expectation of $p-i$ decreases in $q$, since its derivative in $\log q$ is the covariance with $i$. Hence the series is at most $(1+\xi)/(1-q)$ with $\xi=e x\theta_* H_p/(1-tQ_0^*)$. On the other hand
+\[
+ 1-G\ge1-\exp(-b x\theta_*)\ge b x\theta_*(1-t\nu),
+\]
+using $\beta R_{\max}\le1$. Condition \eqref{eq:15} implies $(r-1)\xi\le1-G$, so $r[1-(1-q)/(1+\xi)]\le1$ as required. For the other terms of \eqref{eq:14} we use the weaker common lower cash slope
+\[
+ M=\max\{0,1-1/(1+l)\}(1-t e_1Q_0^*),\qquad e_1=1-1/\gamma_1,
+\]
+rounded down. This follows from $G\le1$ and $B\le\exp(t e_1 Q_0^*)$.
+
+\subsection{Bounds used in the certificate}
+Let $z$ be the lower bound on every $(\beta R_j)^b$ from the curvature calculation. Define
+\begin{align*}
+ N&=ah+(1-a)r_1,\quad c_0=N+h_+t,\\
+ C&=\min\{c_0+t,\ p c_0/\textstyle\sum_{i=0}^{p-1}z^i\},\quad
+ U=\min\{C,\ c_0+\eta t(1+X)\}.
+\end{align*}
+At the capital minimum $\alpha(Y_j-\delta K_j)$ is at most $N$ as in Section~\ref{sub:ky}. It is strictly positive there, so $N\le0$ excludes a cell. The net output derivative is at most $h$, giving the bound $c_0$ elsewhere. The earlier mean and budget arguments give $\alpha C_j\le C$. When $d_j^*\ge0$, $k_j-k_{j+1}\le\eta$. The mean value theorem then gives $\alpha(K_j-K_{j+1})\le t(1+X)\eta$, so $\alpha C_j\le U$.
+
+Use $\mathcal E(s)=1/(1-s)$ for $0\le s<1$. Write $Y^*$ for the range of $Y_j^*$ and let
+\[
+ y_j^-=Y_j^*-\min_i Y_i^*,\quad y_j^+=\max_i Y_i^*-Y_j^*,\quad
+ q_j^- = Q+Q_j-\min Q_j,\quad q_j^+=Q+\max Q_j-Q_j,
+\]
+where extrema are over dates. Set $P=(1-M)(1-a)r_1(1+t)$ and $V(c)=[(1-M)c-Ma]_+$. We claim
+\begin{align}
+ d_j^*&\le P y_j^-+\mathcal E(tY^*)[V(U)Y^*+e_1 U q_j^+\mathcal E(t q_j^+)],\nonumber\\
+ -d_j^*&\le P\mathcal E(tY^*) y_j^+ + V(C)Y^*+e_1 C q_j^- . \label{eq:16}
+\end{align}
+To see this, multiply \eqref{eq:14} by $m_j/x$. Each positive level change after multiplication dominates the corresponding log change divided by $x$, since $m_j u_j,m_j u_{j+1}\ge1$. The wage differences relative to $v_j$ are $1-\exp(-\alpha x y_j^-)$ and $\exp(\alpha x y_j^+)-1$, and $\alpha w_j\le(1-a)r_1(1+t)$. Further, $\log T=\alpha xY^*$, $\log(F_j/T)=e\alpha x q_j^+$ and $\log(F'_j/T)=e\alpha x q_j^-$. For the forward bound use $\exp(s)\le\mathcal E(s)$ and $\exp(s)-1\le s\mathcal E(s)$. For the reverse use $(T-1)/F'_j\le\log T$ and $1-T/F'_j\le\log(F'_j/T)$. This proves \eqref{eq:16}, including when the left side is negative.
+
+When testing $Y_{\max}/Y_{\min}\ge c/(c-1)$, we also have $\alpha x\ge 1/c$. Write $v_j^*=k_j-k_{j-1}$. The capital acceleration inequality in Section~\ref{annual}, divided by $K_j x$, gives
+\begin{equation}\label{eq:17}
+ v_{j+1}^*\le\max\{(1+h)v_j^*,(1+l)z v_j^*\}+c(1-z)N.
+\end{equation}
+Indeed $\exp(s)-1\ge s$ and $1-\exp(-s)\le s$ for either sign. Use $\alpha(Y_j/K_j-\delta)\le N$. At the trough the same argument uses the sharper growth floor from the left endpoint of the maximum-return cell. No part of \eqref{eq:17} is needed in the unrestricted-amplitude checks.
+
+\subsection{Exhaustive coverage}\label{sub:cover}
+The program \prog{code/certificates/runenv.py} uses \prog{code/certificates/envelope.py} and the three return refinements of \prog{code/certificates/phase.py}. It starts with 48 equal cells for the maximum net return on $[-\delta_0,1/\beta_0-1]$ and adjacent curvature intervals with endpoints $1,1.5,2,2.5,3,4,5$. For maximum-return cell $[s,h]$ the largest rental lies in $[\max(0,s+.04),h+\delta_0]$. Shares initially cover the full stated interval. Where necessary the verifier bisects the share, rental or curvature interval. In threshold checks a drawdown bound strictly below $1/c$ excludes the cell.
+
+Fix a trough at zero and try every other date as a peak. Enclose each $k_i$ in $[b_i,c_i]\subseteq[0,1]$ with these two entries fixed. For an arc $I$ from just after $j$ through $i$ use
+\[
+ Q_i-Q_j=\frac1p\sum_{s\in I,\,t\notin I}(\theta_s-\theta_t)/\alpha.
+\]
+For a derivative interval $[L,H]$ of $\theta/\alpha$, each summand is at most $\max\{L(c_s-b_t),H(c_s-b_t)\}$. Use the corresponding derivative bounds for $\theta$ to enclose $\theta_i-\theta_*$. Thus \eqref{eq:16} bounds both directions of $k_{i+1}-k_i$. Each bound shortens both endpoint intervals. Likewise \eqref{eq:17} is the union of two linear half-spaces. For each of its three coordinates retain the weaker bound from the two alternatives. Repeated passes either give an empty interval or leave a box that can be bisected in a widest coordinate. Both children include the midpoint. Exhaustion of a computational budget forces parameter subdivision or failure. Only contradictions count as exclusions.
+
+All parameter calculations use fractions, with directed rounding of auxiliary coefficients. Capital endpoints are outward bounds on a lattice of mesh $10^{-7}$ and represent closed real intervals. The primary $1\%$ tests visit 858 and 5,773 capital boxes for periods seven and eight. The $0.25\%$ test at seven visits 2,256. A separate implementation uses 64 return cells, a different aggregate recursion and direct arc sums. The verification imposes no grid on households. Together with the shorter exclusions these calculations prove Theorem~\ref{annualmain}.\hfill$\square$
+
+
+\subsection{What longer cycles would require}\label{sub:longer}
+The same inequalities give a restriction on capital relative to annual output. Within the full parameter box, an orbit with $Y_{\max}/Y_{\min}\ge1.01$ would have to satisfy the corresponding strict inequality below.
+\[
+\begin{array}{lrrrr}
+\toprule
+p&9&10&11&12\\
+\midrule
+\text{Strict upper bound for }\min_j K_j/Y_j &2.5&3&4&5\\
+\bottomrule
+\end{array}
+\]
+Indeed let $k$ be the proposed lower bound on the minimum ratio. Since $R_j-1+\delta=\alpha Y_j/K_j$, each share cell $[a,A]$ now requires $r_1\le A/k$. Intersect the rental interval with this half-line and repeat the preceding exclusions for each period. The program \prog{code/certificates/ratio_duration.py} uses 48 return cells and direct sums over the complementary arcs. All four computations give contradictions, including at equality. The restrictions refer to the trough on the hypothesized orbit. They do not restrict the capital-output ratio at a stationary equilibrium.
+
+\subsection{A bound independent of duration}\label{sub:alldur}
+The joint comparison becomes less restrictive as the number of phases grows. A separate comparison at the capital peak gives a bound uniform over all periods. Let $F=Y_{\max}/Y_{\min}>1$, $\rho=(1-\alpha)/\alpha$, and let $L$ be the minimum productivity, measured in units of mean productivity. Put
+\[
+ Z=\frac{\rho(1-\beta d)}{\beta d F^\rho+1-\beta d},\qquad
+ S_g(s)=\frac{(1+s)^g-1}{s}\quad (s>0).
+\]
+Every annual cycle satisfies
+\[
+ \frac{F^\rho-1}{\rho}\le (1-L/F) S_\gamma\big(Z(1-L/F)\big).
+\]
+In particular the output ratio is strictly below $1.85,2.58,3.23,3.81,4.35$ for curvature bounded above by $1,2,3,4,5$, respectively. These are coarse bounds on very large cycles. For logarithmic utility the earnings-sensitive bound also gives $F-1\le\sqrt{2\alpha(1-L)}$.
+
+To prove this, set $q_*=\min\{1,\beta^{1/\gamma}R_{\min}^{1/\gamma-1}\}$ and $I=Lw_{\min}$. At every accessible cash level $x$ optimal consumption satisfies $c\ge (1-q_*)x+q_* I$. Induct from terminal consumption of all cash. For zero saving the result is immediate. At positive saving $s$, the next consumption is at least $(1-q_*)R_{t+1}s+I$ in every successor. Euler equality and $G_{t+1}\le1$ therefore imply $c\ge (1-q_*)s/q_*+I$, as required. Pass to the infinite horizon as above.
+
+At the date preceding a peak, aggregate savings cannot exceed $q_*(R_{\min}K_{\max}+w_{\max}-I)$ because total cash $dK+Y$ increases in $K$. Dividing by $K_{\max}$, using $q_*\le(\beta R_{\min})^{1/\gamma}/R_{\min}$ and $\beta R_{\max}\le1$, gives
+\[
+ 1+ z(F^\rho-1)/\rho=R_{\max}/R_{\min}
+ \le [1+z(1-L/F)]^\gamma,\qquad z=\rho(R_{\min}-d)/R_{\min}.
+\]
+Since $(R_{\max}-d)/(R_{\min}-d)=F^\rho$, one has $z\le Z$. Convexity makes $S_\gamma$ nondecreasing. At $\gamma=1$ multiply by $\rho F$ and use the quadratic Taylor lower bound for $F^{1+\rho}$ about one.
+
+For the numerical constants, $(F^\rho-1)/\rho$ increases in $\rho\ge1.5$. At curvature one use $1.85^{1.5}>2.5$. For $g=2,3,4,5$, take $(f,s)=(2.58,.077),(3.23,.055),(3.81,.043),(4.35,.035)$ respectively. If $F\ge f$ then $Z\le .21\rho F^{-\rho}\le .315 f^{-1.5}<s$, since $1.5\log f>1$. Yet $f^{1.5}>1+1.5S_g(s)$ in all four cases, by squaring the positive sides. This is impossible.
+
+The earnings restriction can use the entire transition law. For any vector $0<h_i\le\ell_i$ satisfying
+\[
+ h_i\le \left(\sum_j P_{ij}[(1-q_*)\ell_j+q_*h_j]^{-\gamma}\right)^{-1/\gamma},
+\]
+replace $L$ in the amplitude inequality by $\sum_i\pi_i h_i$. Indeed the same induction gives $c\ge(1-q_*)x+q_*w_{\min}h_i$ in state $i$. The certainty equivalent of the next consumption is bounded below by $(1-q_*)R_{t+1}s+w_{\min}h_i$ by the constant-shift inequality of Section~\ref{sub:prop}. Aggregate using stationarity. Starting all $h_i$ at $L$ and replacing each by the minimum of $\ell_i$ and its displayed right side preserves feasibility at each simultaneous iteration by monotonicity. For logarithmic utility $q_*=\beta$, making every such bound independent of the unknown orbit.
+
+The same argument gives strict capital-ratio caps $6.35,15,24,35,45$ at the respective five curvature cutoffs. For each proposed cap $k$, if $K_{\max}/K_{\min}\ge k$ then $F^\rho\ge H(\rho)=k^{\rho/(1+\rho)}$. Since $\log k<4$, $H$ is concave on $[1.5,3]$ and $\rho/H(\rho)$ is increasing there by differentiation. Thus $Z\le .63/k^{3/4}$. For $g=1,\ldots,5$ take $s=.16,.083,.059,.044,.037$ respectively. Each $s$ exceeds this bound and $H(\rho)>1+\rho S_g(s)$ at $\rho=1.5,3$, by raising to integer powers. Concavity extends the contradiction to every intermediate share.
+
+The program \prog{code/certificates/barrier.py} checks the rational inequalities used in both sets of caps. These all-duration estimates leave ample room for a $1\%$ output cycle.
+
+\subsection{When capital approaches a cycle}
+\label{sec:asymptotic}
+A transition solver may report an oscillation that settles down gradually. To use the duration bounds in that case, one has to recover the entire limiting wealth distribution. Convergence of capital by phase alone does not give that conclusion by definition. The proposition assumes positive limits. This excludes no pattern with finite limits that are not all equal: since $K_{t+1}\le AK_t^\alpha+dK_t$, a zero limit in one phase would make every limit zero.
+
+\begin{proposition}[Periodic limits of capital]\label{asymptotic}
+Under the annual assumptions of Theorem~\ref{excl}, suppose an equilibrium satisfies
+$K_{np+j}\to k_j>0$ for $0\le j<p$, with the $k_j$ not all equal. Then the joint laws converge along the same phases in first Wasserstein distance. The limits form a periodic competitive equilibrium. All the global duration and amplitude restrictions therefore apply to the limiting pattern.
+\end{proposition}
+
+\begin{proof}
+Read subscripts on limiting prices and quantities modulo $p$. Aggregate consumption has limits $C_j=Ak_j^\alpha+dk_j-k_{j+1}\ge0$. The integrated Euler inequality of Section~\ref{annual} passes to these limits. At a trough $j$ of capital,
+$C_{j-1}\ge Ak_j^\alpha-\delta k_j\ge C_j$.
+If any $C_i$ were zero, the Euler inequality would force all to be zero. Iteration of the strictly increasing resource function could then have no nonconstant periodic orbit. Hence $C_j>0$ and $\beta R_j\le1$ at the trough. The return is strictly lower at some other phase. With bars denoting geometric means, $\bar G=(\beta\bar R)^{1/\gamma}<1$.
+
+All prices along the path stay in compact positive intervals. Along each phase the future price sequence converges coordinatewise to the periodic price sequence. Optimal saving converges uniformly on compact asset sets to the corresponding periodic rule. Indeed the finite-horizon approximation in Section~\ref{annualphase} is uniform for these price strings. On a compact starting set, consuming all current cash and then wages gives a uniform lower continuation bound. The positive log-utility tail is $O((1+T)\beta^T)$ by the budget, and for $\gamma>1$ utility is bounded above by zero. Thus finite values approximate infinite values uniformly. Finite policies are continuous, and strict concavity of current utility on the bounded cash interval gives uniform convergence of first choices.
+
+Consider the actual, possibly nonperiodic, price string. The finite planning proof in Section~\ref{annualphase} bounds the wealth Lipschitz coefficient of saving by $\lambda_t\le R_t$. If $\bar R<1$, the product of these coefficients over any sufficiently late $p$ dates is bounded by a common $\eta<1$. Otherwise $\bar q=\bar G/\bar R<1$ for the limiting phases. All sufficiently late $p$-step products of $q_t$ are then bounded above by a common $q_0<1$. The series for $J_t$ has a uniform geometric tail and converges by phase to the corresponding periodic series. Using $1-1/J_t=q_{t+1}J_{t+1}/J_t$, the product of the bounds $\lambda_t$ over $p$ steps tends to $\bar G^p<1$. This proves the same contraction in both cases, including at the limiting prices.
+
+On joint laws with productivity marginal $\pi$, use the sum of the conditional asset $W_1$ distances weighted by $\pi_i$. This is a complete metric on laws with finite first moments and dominates joint $W_1$. Coupling households with common labor histories shows that each late $p$-step map contracts by $\eta$. The limiting map for phase zero has a unique fixed law. Propagating it through the other phases gives a periodic family. Applied to the fixed law, the actual $p$-step maps converge to its limiting map by policy convergence and the integrable $p$-step budget bound $C(1+a)$. The distances at successive phase-zero dates thus satisfy $d_{n+1}\le\eta d_n+o(1)$ and tend to zero. The intermediate dates follow by the same finite-step comparison. Means pass to the limit and equal $k_j$, so markets clear at every phase.
+\end{proof}
+
+\section{Local restrictions for deterministic saving spells}
+\label{sec:spells}
+The original examples have deterministic earnings between dates of zero wealth. In this class one can locally go beyond the preceding duration bounds. The conclusion concerns local bifurcation alone. In particular it allows distant periodic solutions.
+
+\begin{theorem}[Regenerative spells]\label{thm:spells}
+Consider a stationary equilibrium with $1<R\le 1/\beta$ in the annual parameter box of Theorem~\ref{excl}. Suppose labor states form a finite collection of deterministic spells. At the last state of each spell, labor transitions randomly to the first state of another spell or of the same one. Length-one spells are allowed. On the stationary law, each spell starts with zero wealth, savings are strictly positive before its final date, and final savings vanish with strict Euler inequality. Then for each $2\le p\le20$ there is a neighborhood of the constant capital vector containing no nonconstant $p$-periodic equilibrium. This holds also at nearby primitive values preserving the spell graph.
+\end{theorem}
+
+\begin{proof}
+Normalize stationary capital to one. Index each spell by $i=0,\ldots,n-1$, write $a_i$ for entering wealth, and denote wage earnings by $y_i$. Each step of a given spell has the same stationary mass. In the following calculations sum across spells using those masses. Write
+\[
+ G=(\beta R)^{1/\gamma},\quad q=G/R,\quad
+ \phi=(1-\alpha)(R-d),\quad D=(R-d)/\alpha+d-1.
+\]
+The spell solves $c_i=c_0 G^i$, $a_{i+1}=Ra_i+y_i-c_i$, $a_0=a_n=0$. The weighted sums of $a_i$ and $c_i$ over all spells and steps are one and $D$.
+
+The strict inequalities ensure that the same finite formulas at nearby periodic trial prices give optimal policies on the proposed support. To see this, impose zero endpoints and use the Euler growth factors at the trial prices. The accumulated budget is linear in initial consumption with strictly positive coefficient, so its solution is smooth. Interior savings and strict final Euler inequalities persist by continuity. The telescoping proof of Lemma~\ref{suff} applies to these finitely many states, including log utility by the tail bound in Section~\ref{annualphase}. For a nonconstant periodic equilibrium near this point, Section~\ref{annual} gives $\beta R_t\le1$ at every date with strict inequality somewhere. Section~\ref{annualphase} therefore gives $\prod_{t=1}^p\lambda_t<1$. A coupling with a common labor path contracts the conditional wealth discrepancy in mean absolute distance over a period, so the proposed law is the only periodic law with finite first moment at those prices.
+
+It suffices to show that the linearized market-clearing equations have no nonconstant Fourier mode. Indeed, subtract mean clearing from each phase's clearing residual. The resulting map vanishes for every constant trial vector by symmetry. If its derivative restricted to zero-mean perturbations is invertible, the implicit function theorem gives local uniqueness of the zero-mean component conditional on the mean and other primitives. This argument does not require the stationary root to be simple.
+
+At a nonconstant Fourier mode $z^t$, $z^p=1$, $z\ne1$, perturb capital by $z^t$. Write $x_i z^t$ and $c_i(\alpha-u_i) z^t$ for the corresponding changes in wealth and consumption at age $i$ at date $t$. Differentiation gives
+\[
+ z x_{i+1}-R x_i=\alpha a_{i+1}-(\alpha R+\phi)a_i+c_i u_i,\qquad
+ u_i=A+Bz^{-i},\quad A=\alpha+\frac{\phi}{\gamma R(1-z^{-1})}.
+\]
+Indeed, the return derivative is $-\phi$, the income derivative is $\alpha y_i$, and the Euler growth equation implies $u_i= z^{-1}u_{i-1}+\alpha(1-z^{-1})+\phi/(\gamma R)$ for $i\ge1$. Set
+\[
+ H=\phi+\alpha R(1-z^{-1}),\quad
+ f=\frac{\sum_{i=0}^{n-1}G^iz^{-i}}{\sum_{i=0}^{n-1}G^i},\qquad
+ g=\frac{\sum_{i=0}^{n-1}q^iz^{i}}{\sum_{i=0}^{n-1}q^i}.
+\]
+Summing the budget derivatives after multiplying by $(z/R)^i$ and using $x_0=x_n=0$ gives $Bc_0\sum q^i=H\sum (z/R)^i a_i-Ac_0\sum (qz)^i$. Hence
+\[
+ \sum_i c_i u_i
+ =A(1-fg)\sum_i c_i+
+ H\frac{\sum_i G^iz^{-i}}{\sum_i q^i}\sum_i (z/R)^i a_i .
+\]
+Linearized clearing would require the weighted sum of these expressions over spells to equal $z-1+\phi_0$, where
+\[
+ \phi_0=(1-\alpha)\delta=\phi-(1-\alpha)(R-1).
+\]
+Indeed clearing of the goods market makes the change of aggregate consumption $(R-z)z^t$, and this change is $(\alpha D-\sum_ic_iu_i)z^t$ with the sum aggregated over spells. The identity $\alpha D-R=\phi_0-1$ gives the assertion. It also follows by adding the budget derivatives without weights within each spell and using aggregate $x=1$.
+
+Put $s=|z-1|/2\ge\sin(\pi/20)>.156$ and $v=(z-1)/(2s)$. Project complex numbers onto $v$ by taking the real part after multiplication by $\overline v$. The target projects to $(2-\phi_0)s\ge(2-\phi)s$. Since $\Re v=-s$ and $A=\alpha-\phi v/(2s\gamma R)$, the first term above projects to at most $\alpha|\Im(fg)|\sum_i c_i$. To bound the second, let $S_n=\sum_{i=0}^{n-1}.94^i$. Both $q$ and $G$ belong to $[.94,1]$. A geometric sum with decreasing weights starting at one is a convex combination of partial sums of unit-modulus powers, of modulus at most $1/s$. Thus
+\[
+ \left|\frac{\sum G^iz^{-i}}{\sum q^i}\right|\le\frac{\min(n,1/s)}{S_n}<1.161.
+\]
+For $n\le6$ use $6/S_6$ and for $n\ge7$ use $1/(.156 S_7)$.
+
+The sum of the absolute differences of the probabilities proportional to $G^i$ and $q^i$ is at most $(n-1)\log R/2$. To see this, differentiate probabilities proportional to $\exp(t i)$ with respect to the real parameter $t$, where $i$ is the age index. The sum of absolute derivatives is the mean absolute deviation of age, bounded by its standard deviation, at most $(n-1)/2$. Since $\log R<.064$,
+\[
+ |\Im(fg)|\le |f|\,|g-\overline f|
+ \le \frac{.032(n-1)}{.156 S_n}\quad(n\le18).
+\]
+This bound increases with $n$ and is below $.312$ at 18. For $n\ge19$, $|fg|\le(.156 S_{19})^{-2}<.312$.
+
+Finally, $\phi<.138$, $\alpha R<.426$, $\alpha D<.154$ and
+$|H|^2=\phi^2+4s^2\alpha R(\phi+\alpha R)$. Since $R>1$ and assets are nonnegative, projection and aggregation would require
+\[
+ 1.862\le \frac{.154\cdot .312}{s}
+ +1.161\sqrt{(.138/s)^2+4\cdot .426\cdot .564}.
+\]
+The right side is decreasing and below $1.842$ at $.156$, a contradiction.
+\end{proof}
+
+\subsection{Longer periods in the spell economy}
+\begin{theorem}[Longer periods; computer-assisted]\label{thm:logspell}
+Under the hypotheses of Theorem~\ref{thm:spells}, the same local conclusion holds for each $2\le p\le110$. It holds for every fixed $p\ge2$ if $1\le\gamma\le13/4$ or if any of the six parameter restrictions in the proof holds.
+\end{theorem}
+\begin{proof}
+Keep the Fourier notation of Theorem~\ref{thm:spells}. By conjugation let $z=\exp(\mathrm i\omega)$ with $0<\omega\le\pi$. Its proof already rules out every mode with $\sin(\omega/2)\ge .156$, whatever the period. Thus take $\theta=\omega/2<.16$. Put
+\[
+ a=1-\cos\omega,\quad b=\sin\omega,\quad r=R-1,\quad
+ u=\alpha R,\quad t=(a+r)/b,\qquad P(Y)=\Re Y+t\Im Y .
+\]
+Write $\psi=\phi/\gamma$, $J=\psi+u(a+\mathrm ib)$ and $x=z/R$. Divide the necessary complex clearing identity by $J$. Then $A/J=1/[R(1-z^{-1})]$. We first show that
+\[
+ P\left(\frac{z-1+\phi_0}{J}\right)>
+ P\left(\frac HJ\frac{\sum_{k=0}^{n-1}q^k x^{i-k}}{\sum_{k=0}^{n-1}q^k}\right)
+\]
+for every asset age $i$. We hold $G,q$ fixed for this comparison. After multiplying by $|J|^2$, both sides are affine in $\psi$. It suffices to check the endpoints $\psi=\phi$ and $\psi=\phi/5$ for periods up to 110. For arbitrary periods with $1\le\gamma\le13/4$ check $\psi=\phi$ and $\psi=4\phi/13$. At every endpoint write
+\begin{align*}
+ U&=P(H\overline J)=\phi\psi+2au(\psi+u)-ru(\phi-\psi),\\
+ N&=P((z-1+\phi_0)\overline J)=\phi_0\psi+r\psi+2auR-u\phi_0 r,\\
+ W&=u(\phi-\psi)(2aR+r^2),\qquad B=(r+a)U+W .
+\end{align*}
+Since $u-\alpha=\alpha r$ and $\phi-\phi_0=(1-\alpha)r$,
+\begin{equation}\label{eq:gap}
+ N-U=\alpha r^2[(1-\alpha)R-\psi]+2au(R-u-\psi),
+\end{equation}
+and both brackets are at least $(1-\alpha)d\ge.528$ because $\psi\le\phi$. For every integer $j$,
+\[
+ P(H\overline J z^j)=U\cos(j\omega)+B\sin(j\omega)/b .
+\]
+
+\paragraph{First endpoint.} For $J=H$, the target projection satisfies
+\[
+ P\left(\frac{z-1+\phi_0}{H}\right)-1
+ =\frac{\alpha r^2[(1-\alpha)R-\phi]+2ua(R-u-\phi)}{\phi^2+2au(\phi+u)}
+ >a\ge\sec\theta-1 .
+\]
+Indeed this is \eqref{eq:gap} divided by $|H|^2$, and $R-u-\phi=(1-\alpha)d\ge.528$, $u\ge.25$, $a<.052$, $u<.426$ and $\phi<.138$.
+
+The asset coefficient projects to at most $\sec\theta$. For any integer $j\ge0$,
+\[
+ R^jP(x^j)=\frac{\cos((2j-1)\theta)}{\cos\theta}+r\frac{\sin(j\omega)}{b}
+ \le\sec\theta+rj\le R^j\sec\theta.
+\]
+For negative exponents it suffices that $\sum_{j=1}^M q^j(P(x^{-j})-1)\le0$ for every $M\ge1$. Since $q=G/R$ with $G\le1$, summation by parts reduces this to
+\[
+ P\left(\sum_{j=1}^M z^{-j}\right)\le\sum_{j=1}^M R^{-j}.
+\]
+If $M\omega\le\pi$, each $P(x^{-j})\le1$ because
+$P(x^{h+1})-P(x^h)=-R^{-h-1}|z-R|^2\sin(h\omega)/b\ge0$ for $-M\le h<0$.
+Otherwise let $C=\cot\theta$. The left side is
+\[
+ -\tfrac{1+tC}{2}(1-\cos(M\omega))+\tfrac{C-t}{2}\sin(M\omega)
+ \le\min\left\{C/2,\frac{(C-t)^2}{4(1+tC)}\right\}
+ \le\min\{1/\omega,1/(2r)\}.
+\]
+Here $0<t<C$, $t\ge r/b$ and $Cb\le2$. The right side is $(1-R^{-M})/r\ge M/(1+Mr)$, which suffices whether $Mr\le1$ or $Mr\ge1$.
+
+\paragraph{Second endpoint.} Take $\psi=\phi/5$ and $p\le110$, so $a\ge 2\sin^2(\pi/110)>.00163$. Put $M=B-rNR^7$. The rational check in \prog{code/certificates/SpellLong.py} verifies
+\[
+ U>0,\qquad a(2-a)\{[NR^7(1-7r)]^2-U^2\}-M^2>0.
+\]
+It maps $\alpha,\delta,R,a$ from the unit cube onto their closed intervals $[.25,.40]$, $[.04,.12]$, $[1,50/47]$, $[.00163,.052]$ by increasing affine maps. The two polynomials have component degrees $(2,2,3,1)$ and $(4,4,20,4)$. In each coordinate of degree $m$, replace a power $v^i$ by $v^i[v+(1-v)]^{m-i}$ and expand in the basis $v^j(1-v)^{m-j}$. All 72 and 2,625 tensor coefficients are strictly positive, proving positivity on the entire cube including its boundary.
+
+For $j\ge0$, the discrete tangent inequality $R^j\ge R^7[1+(j-7)r]$ and $\sin(j\omega)/b\le j$ give
+\begin{align*}
+ P(H\overline J z^j)&=U\cos(j\omega)+B\sin(j\omega)/b\\
+ &\le\sqrt{U^2+M^2/b^2}+rNR^7j<NR^j .
+\end{align*}
+
+\paragraph{Third endpoint.} Now let $\psi=4\phi/13$ and allow every $0<a<.052$. Retain $U,N,W,B$ with this new $\psi$. The same rational check verifies $U>0$ on the closed range and
+\begin{equation}\label{eq:quad}
+ 2(N-U)[Nr^2+a(2-a)U]>\left(B-rN+Nr^2/2\right)^2 .
+\end{equation}
+For the second test substitute $a=v r^2/3$ and $a=r^2/3+.052v$ in turn, $0\le v\le1$. The component degrees are $(2,2,3,1)$ for $U$ and $(4,4,12,4)$ for each part of \eqref{eq:quad}. All coefficients in the same basis are nonnegative. Those of $U$ are positive, and so are those of \eqref{eq:quad} with return-coordinate index at least 4. Since $r>0$, some strictly positive term contributes everywhere.
+
+When $U\ge0$, \eqref{eq:quad} gives the comparison for every integer $j\ge0$. To see this, put $s_j=\sin(j\omega)/b$. Then $|s_j|\le j$ and $1-\cos(j\omega)\ge\sin^2(j\omega)/2=a(2-a)s_j^2/2$. With $R^j\ge1+jr+j(j-1)r^2/2$ and $N>0$,
+\begin{align*}
+ NR^j-P(H\overline J z^j)
+ &\ge N-U+N\left(r-\frac{r^2}{2}\right)j+\frac{Nr^2}{2}j^2+\frac{a(2-a)U}{2}s_j^2-Bs_j\\
+ &\ge N-U-\left(B-rN+\frac{Nr^2}{2}\right)s_j+\frac{Nr^2+a(2-a)U}{2}s_j^2>0,
+\end{align*}
+where the strict inequality follows from the negative discriminant.
+
+\paragraph{Negative powers for the last two endpoints.} Use again the partial sums above. For any $m\ge1$,
+\[
+ P\left(H\overline J\sum_{j=1}^m z^{-j}\right)
+ =U P\left(\sum_{j=1}^m z^{-j}\right)-\frac{W}{b}\sum_{j=1}^m\sin(j\omega)
+ \le U\sum_{j=1}^m R^{-j}+W/4<N\sum_{j=1}^m R^{-j}.
+\]
+The cosine difference identity bounds the sine sum below by $-\tfrac12\tan(\theta/2)$, and $\tan(\theta/2)/(2b)<1/4$. The inequality $RW/4<N-U$ follows from \eqref{eq:gap} term by term, since $R^2(\phi-\psi)/4<.04<.528$. Finally $\sum R^{-j}\ge1/R$. Summation by parts with weights $G^j$ proves the desired bound on the negative powers in the asset coefficient. This completes the asset comparisons for the three endpoints.
+
+\paragraph{All curvatures at the annual benchmark.}
+The same local conclusion holds at every fixed finite period for every $\gamma\in[1,5]$ if the economy satisfies any row of the following table within the annual parameter box.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Minimum $\beta$& Maximum $\alpha$& Minimum $\delta$\\\midrule
+.94&.34&.08\\
+.95&.36&.08\\
+.96&.36&.06\\
+.97&.36&.05\\
+.98&.36&.04\\
+.96&.30&.04\\\bottomrule
+\end{tabular}
+\end{center}
+Indeed repeat the third endpoint test with $\psi=\phi/5$. No other estimate changes. For each row \prog{code/certificates/SpellLong.py} limits $R$ above by the reciprocal of the tabulated discount factor and uses the indicated intervals for $\alpha,\delta$. The test for $U$ and the two parts of \eqref{eq:quad} have the same degrees and the same signs of the coefficients as for the third endpoint. This includes $(\beta,\alpha,\delta)=(.96,.36,.08)$.
+
+\paragraph{Consumption.} Write $D_0=1-fg$. We prove
+\[
+ \Im D_0\le\tau\cot\theta\,\Re D_0,\qquad \tau=\frac{R-1}{R+1}.
+ \tag{*}
+\]
+Expanding the two sums and pairing terms with indices differing by $m$ gives
+\[
+ D_0=\sum_{m=1}^{n-1}w_m\{1-\cos(m\omega)+\mathrm i\,\tau_m\sin(m\omega)\},
+\]
+\[
+ w_m=\frac{(G^m+q^m)\sum_{h=0}^{n-1-m}(Gq)^h}{(\sum_{h=0}^{n-1}G^h)(\sum_{h=0}^{n-1}q^h)},\qquad
+ \tau_m=\frac{R^m-1}{R^m+1}.
+\]
+The $w_m$ decrease and $b_m=\tau_m/(m\tau)$ decreases from one by concavity of $\tanh$ on the positive half-line. It suffices by summation by parts with weights $w_m b_m$ to show
+\[
+ \sum_{m=1}^N\{1-\cos(m\omega)-m\tan\theta\sin(m\omega)\}\ge0.
+\]
+For $N\omega\le\pi$ this holds term by term since $\tan(m\theta)\ge m\tan\theta$ for $m\theta<\pi/2$, with the endpoint immediate. Otherwise writing $y=(2N+1)\theta>\pi$, the sum divided by $(2N+1)/4$ equals
+\[
+ 2+\frac{\cos y}{\cos\theta}-\frac{3\sin y}{(2N+1)\sin\theta}
+ \ge 2-\sec\theta-\frac{3\theta}{\pi\sin\theta}>0
+\]
+by $\theta<.16$. This proves $(*)$.
+
+Put $C=\cot\theta$. At every curvature $A/J=1/[R(1-z^{-1})]=(1-\mathrm i C)/(2R)$. Therefore
+\[
+ 2R P(A D_0/J)=(1-tC)\Re D_0+(C+t)\Im D_0\le0
+\]
+since $(tC-1)/(C+t)=\tau C$. Aggregate wealth is one, so the strict comparison for every asset coefficient gives the contradiction. The local argument of Theorem~\ref{thm:spells} applies separately at each fixed period, without claiming a common neighborhood over periods.
+\end{proof}
+
+\subsection{A further extension to curvature 3.8}
+\begin{theorem}[Curvature up to 3.8; computer-assisted]\label{longspell}
+Under the hypotheses of Theorem~\ref{thm:spells}, the same local conclusion holds for every fixed integer period $p\ge2$ over the full annual parameter box whenever $1\le\gamma\le 19/5$.
+\end{theorem}
+\begin{proof}
+The previous affine projection proof reduces this claim to a new endpoint $\psi=5\phi/19$. Use the same $U,N,W,B$ with this value of $\psi$. By the exact coefficient test below, \eqref{eq:quad} holds for every $0<a\le.052$, and $U>0$ for $a\ge r^2/3$. Whenever $U\ge0$, the argument after \eqref{eq:quad} and the previous negative-power bound therefore suffice.
+
+For $0<a\le r^2/3$, $U$ can be negative. The same test gives $N,B,aU+B,N+RU>0$ and
+\begin{align*}
+ 4(N-U)(Nr^2/2+Ua)&>[N(r-r^2/2)-B]^2,\\
+ \tfrac83(2-a)(aU+B)N&>r[(2-a)U-B]^2 .
+\end{align*}
+Suppose $U<0$. For integers $j\ge0$, $1-\cos(j\omega)\le j^2a$ and $\sin(j\omega)\le jb$. Thus
+\begin{align*}
+ NR^j-P(H\overline J z^j)
+ &\ge N-U+[N(r-r^2/2)-B]j+[Nr^2/2+Ua]j^2>0
+\end{align*}
+by the negative discriminant, since $N-U>0$.
+
+For the negative exponents only $U<0$ needs a new argument. If $m\omega\le\pi$, the sum of the first $m$ cosines is at least $-1$ by the finite cosine formula, and those sines are nonnegative. Hence
+\[
+ P(H\overline J\textstyle\sum_{j=1}^m z^{-j})\le -U<N/R.
+\]
+Otherwise, the same projection equals
+\[
+ -\frac{aU+B}{2a}(1-\cos(m\omega))
+ +\frac{(2-a)U-B}{2b}\sin(m\omega)
+ \le\frac{[(2-a)U-B]^2}{4(2-a)(aU+B)}<\frac{2N}{3r}.
+\]
+The first inequality follows by completing the square using $\sin^2 y\le2(1-\cos y)$. As $\omega/\pi\le\sqrt{a/2}<r/2$, we have $\sum_{j=1}^m R^{-j}\ge m/(1+mr)>2/(3r)$. This proves the partial-sum comparison. Summation by parts and the same consumption inequality complete the proof.
+
+The exact program \prog{code/certificates/Spell38.py} uses the previous unit cube substitution for $\alpha,\delta,R$ and takes $a=v r^2/3$ or $a=r^2/3+.052v$ for $0\le v\le1$. For each of the nine strict tests, all coefficients are nonnegative in the stated polynomial basis and all with the highest exponent index in the return coordinate are positive. Strict positivity follows from $R>1$.
+\end{proof}
+
+For every local conclusion the radius of the neighborhood may depend on the period. The neighborhood concerns trial capital vectors near the given steady state. The proof leaves distant cycles open. It also leaves open the case of random earnings transitions during a saving spell. It implies no claim about attraction from other initial distributions.
+
+
+\section{Economic implications and limits}\label{sec:impl}
+The two constructed examples answer different questions. The large one shows what can happen to investment and consumption when a predictable fall in earnings interacts with sharply changing returns. The small one isolates the logical content of steady-state uniqueness. Table~\ref{tab:amp} reports amplitudes using the low-capital phase as the denominator.
 
 \begin{table}[ht]
 \centering
@@ -458,7 +1187,11 @@ The second economy has $\gamma\simeq8.598$, $\beta\simeq2.66\times10^{-5}$, $\de
 
 Two computational implications follow. A solver that looks only for invariant distributions at constant prices cannot find either cycle. A transition calculation that imposes eventual stationarity can select a different set of paths from the unrestricted equilibrium problem. Neither observation establishes that a given applied calculation misses a relevant path. That would require an analysis of the specified initial distribution and the calibrated primitives. A test of local determinacy does not settle the matter either. Hagedorn (2023) gives such a test for incomplete-markets models with government bonds, based on aggregate marginal propensities to consume and elasticities of asset demand at the steady state. A test of this kind asks whether there is another equilibrium that stays close to the steady state, and it is silent about paths that do not.
 
-This paper does not answer three further questions: whether the mechanism can operate with positive net returns at both phases, whether the cycles constructed here attract equilibrium paths from other initial distributions, and whether one initial joint distribution supports several equilibrium paths despite a unique stationary solution. The examples here separate convergence from stationary uniqueness. The other papers of the series take up the last two. Paper~3 (Atashbar, 2026c) answers the third for the base economy of Theorem~\ref{unique}: a continuum of paths starts from its stationary joint law and converges back to it. Paper~2 (Atashbar, 2026b) answers the third in a different calibration, where two further paths from the stationary law approach opposite phases of a two-cycle. That cycle therefore attracts some paths from another distribution. For the cycles constructed here the second question is not settled, and the first is not settled in any of the three papers.
+\paragraph{Annual interpretation.} In Section IV of Aiyagari (1994, p.~675) the annual discount factor is $.96$, the capital share is $.36$ and depreciation is $.08$. The paper considers $\gamma=1,3,5$ and a seven-state approximation to a persistent labor process. Theorem~\ref{annualmain} covers every admissible earnings chain at those technology and discount parameters. It excludes even tiny cycles through twelve years and swings of $1\%$ or more through fourteen. This is a restriction on exact periodic equilibria. It does not bound fluctuations of a nonperiodic path or shorter-frequency components of a longer orbit.
+
+The first duration left open at the target amplitude in the full box is nine years. A candidate would require $\beta<.96$, $\alpha<.35$, $\delta>.10$ and a trough capital-output ratio below $2.5$. No example in this paper combines the annual ranges, empirically defensible earnings, positive stationary net returns and a permanent $1\%$ output cycle. No general exclusion at arbitrary duration follows. The bounds apply if one requires attraction or stationary uniqueness, since they already preclude existence in the regions indicated.
+
+The distinction between an exact cycle and convergence toward it matters for the two paths in Atashbar (2026b). Both start at the same stationary law and approach an orbit. Proposition~\ref{asymptotic} shows that, in the annual range, a transition cannot avoid the duration bounds merely by approaching its limiting phases gradually. Attraction from a neighborhood of starting laws and the possibility of a large, longer cycle with positive net returns remain separate questions.
 
 \section{How this work was carried out}\label{sec:how}
 
@@ -468,12 +1201,14 @@ Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Eco
 the author's direction and step-by-step guidance. The author chose the problem, directed the work at each
 stage, decided which results to pursue and set the standards of verification. Under that direction
 the results, their proofs, the programs and the first version of the text were obtained with Astra~6.3. The programs were
-then run again, and the proofs and the text were checked separately, with the Claude systems. The six verification
-programs gave the saved outputs. Every proof was derived again, and separately written programs recomputed the two
-examples and the derivatives and repeated the exclusion of other stationary returns outside $[.249,.251]$ in interval arithmetic. These checks changed no theorem and no number. They led to three corrections of
-the text: the earlier results on cycles with a unique steady state in two neighboring models are now stated, the
-questions answered by the other two papers are no longer listed as unanswered, and the small size of the
-neighborhood of Theorem~\ref{unique} is reported under ``Limits'' below. The author is responsible for the content
+then run again with the Claude systems and gave the saved outputs. For Theorems~\ref{main} and~\ref{unique} every proof was
+also derived again with the Claude systems, and separately written programs recomputed the two examples and the derivatives
+and repeated the exclusion of other stationary returns outside $[.249,.251]$ in interval arithmetic. These checks changed no
+theorem and no number. They led to three corrections of the text in Version~1.0: the earlier results on cycles with a unique steady
+state in two neighboring models are stated, the questions answered by the other two papers are not listed as
+unanswered, and the small size of the neighborhood of Theorem~\ref{unique} is reported under ``Limits'' below.
+For Theorems~\ref{duration} to~\ref{annualmain}, \ref{thm:logspell} and~\ref{longspell} the main computations are repeated by second programs with different
+subdivisions or a different method. The proofs of the statements added in Version~1.1 were derived again with the Claude systems. For Theorems~\ref{thm:spells} to~\ref{longspell} this check corrected the linearized market-clearing condition, and the proofs and the programs of Theorems~\ref{thm:logspell} and~\ref{longspell} were changed accordingly; the three statements are the same. The author is responsible for the content
 and for any errors. The results have not yet been peer reviewed.\par}
 
 \medskip\noindent\textbf{Status of the results:}
@@ -483,25 +1218,35 @@ and for any errors. The results have not yet been peer reviewed.\par}
 \item Theorem~\ref{unique}: computer-assisted. The cycle and the uniqueness of the stationary equilibrium at the base economy rest on exact finite computations in outward-rounded integer arithmetic (\prog{code/certificates/cycle.py} and \prog{code/certificates/unique.py}). The reduction of the household problem, the exclusion of high returns and the extension to an open set of economies are proved in Sections~\ref{opt}, \ref{steady} and~\ref{persist}.
 \item The twentyfold example of Section~\ref{large}: computer-assisted (\prog{code/certificates/twenty_certificate.py}).
 \item Tables~\ref{tab:large} and~\ref{tab:amp}: rounded values, verified by rational enclosures (\prog{code/certificates/amplitudes.py}).
+\item Theorem~\ref{duration}: computer-assisted. The inequalities are proved in Section~\ref{annual}, and the bounds are evaluated in exact arithmetic (\prog{code/certificates/annual.py}, repeated by \prog{code/certificates/annual_audit.py}).
+\item Theorem~\ref{excl} and Table~\ref{tab:annual}: computer-assisted. The inequalities are proved in Section~\ref{annualphase}. The exact finite computations are in \prog{code/certificates/phase.py}. The program \prog{code/certificates/phase_audit.py} repeats the two exclusions of cycles of any size, and \prog{code/certificates/six.py} and \prog{code/certificates/Six_matrix_audit.py} treat six years separately. The restrictions of Section~\ref{sub:ky} use \prog{code/certificates/capital_output.py}.
+\item Theorem~\ref{annualmain}: computer-assisted. The joint comparison is proved in Section~\ref{joint}. The exact finite computations are in \prog{code/certificates/runenv.py}, repeated by \prog{code/certificates/phase_extrema_audit.py} and \prog{code/certificates/additional_regions.py}. The restrictions of Section~\ref{sub:longer} use \prog{code/certificates/ratio_duration.py}, repeated by \prog{code/certificates/ratio_second.py}.
+\item The bounds for every duration in Section~\ref{sub:alldur}: proved. The rational inequalities are also evaluated by \prog{code/certificates/barrier.py}.
+\item Proposition~\ref{asymptotic}: the convergence of the joint laws is proved in Section~\ref{sec:asymptotic}. The bounds on the limit are those of Theorems~\ref{duration} to~\ref{annualmain}.
+\item Theorem~\ref{thm:spells}: proved. Its numerical constants are also evaluated in rational arithmetic (\prog{code/certificates/FourierAudit.py}).
+\item Theorems~\ref{thm:logspell} and~\ref{longspell}: computer-assisted. The projection arguments are written proofs, and the positivity of the polynomials is an exact finite computation (\prog{code/certificates/SpellLong.py} and \prog{code/certificates/Spell38.py}, repeated by \prog{code/certificates/IndependentSpell.py}).
 \end{itemize}
 
-\noindent\textbf{What remains open:} Whether such cycles occur with positive net returns at both phases or under empirically plausible parameters, and whether the cycles constructed here attract equilibrium paths from other initial distributions. No bound is given for the size of the open sets in the two theorems. Stationary uniqueness is not established for the twentyfold example or for the economies of Theorem~\ref{main}.
+\noindent\textbf{What remains open:} Whether a nonconstant cycle exists anywhere in the annual range. The paper excludes short cycles there and gives no example of a longer one. Under the full annual assumptions a nonconstant cycle of seven or eight years is not excluded when its output amplitude is below the stated bounds, and a swing of $1\%$ is not excluded from nine years on. For the constructed cycles it remains open whether they attract equilibrium paths from other initial distributions, and whether such cycles occur with positive net returns at both phases. The local results of Section~\ref{sec:spells} leave open distant cycles and random earnings transitions during a saving spell. No bound is given for the size of the open sets in Theorems~\ref{main} and~\ref{unique} or of the neighborhoods in Section~\ref{sec:spells}. Stationary uniqueness is not established for the twentyfold example or for the economies of Theorem~\ref{main}.
 
-\medskip\noindent\textbf{Limits:} The results establish existence in a five-state class of economies. The examples use steep discounting, high risk aversion, $99\%$ depreciation, very small capital shares and negative net returns. They are counterexamples, not calibrations. The cycle with a unique steady state is small: capital differs by about $0.64\%$ between the phases. Computation indicates that its neighborhood is also extremely small in the direction of strictly positive transition matrices. In a floating-point computation, which is part of no proof, we give the uniform distribution a small weight in every row of the base transition matrix and hold the other parameters fixed. At weight $2\times10^{-20}$ the cycle is still there, with a capital ratio of about $1.0045$. At weight $5\times10^{-20}$ we found no cycle. With relative risk aversion near $8.6$, even a tiny probability of a sudden move to the state with the lowest earnings changes saving.
+\medskip\noindent\textbf{Limits:} The existence results hold in a five-state class of economies. The examples use steep discounting, high risk aversion, $99\%$ depreciation, very small capital shares and negative net returns. They are counterexamples, not calibrations. The cycle with a unique steady state is small: capital differs by about $0.64\%$ between the phases. Computation indicates that its neighborhood is also extremely small in the direction of strictly positive transition matrices. In a floating-point computation, which is part of no proof, we give the uniform distribution a small weight in every row of the base transition matrix and hold the other parameters fixed. At weight $2\times10^{-20}$ the cycle is still there, with a capital ratio of about $1.0045$. At weight $5\times10^{-20}$ we found no cycle. With relative risk aversion near $8.6$, even a tiny probability of a sudden move to the state with the lowest earnings changes saving. The annual bounds are lower bounds on the length of an exact cycle, or of a limiting cycle that capital approaches, inside the stated parameter ranges. They need not be sharp, and they do not restrict other nonperiodic paths.
 
-\medskip\noindent\textbf{Programs and saved outputs:} {\sloppy The programs are in \prog{code/} and their saved outputs in \prog{results/}. The command \texttt{python3 code/verify.py} runs six checks in a few seconds with the Python standard library and with assertions enabled. Five of them cover the two separate derivative calculations of Section~\ref{small}, the small cycle, stationary clearing and the twentyfold example. The sixth verifies the rounded changes in Tables~\ref{tab:large} and~\ref{tab:amp}. The code implements arithmetic checks. The economic reductions and the neighborhood arguments are written proofs. The programs in \prog{code/optional/} are further checks and support no proof.\par}
+\medskip\noindent\textbf{Programs and saved outputs:} {\sloppy The programs are in \prog{code/} and their saved outputs in \prog{results/}. The command \texttt{python3 code/verify.py --jobs 4} runs twenty checks with the Python standard library and with assertions enabled, in about eight minutes. Six of them concern Theorem~\ref{unique}, the twentyfold example and the rounded changes in Tables~\ref{tab:large} and~\ref{tab:amp}, and take a few seconds. Fourteen concern the annual bounds and the local results. The programs \prog{ratio_duration.py}, \prog{ratio_second.py} and \prog{barrier.py} for Sections~\ref{sub:longer} and~\ref{sub:alldur} are run separately, as described in \prog{code/README.md}. The code implements arithmetic checks. The economic reductions and the neighborhood arguments are written proofs. The programs in \prog{code/optional/} are further checks and support no proof.\par}
 
 \medskip\noindent\textbf{Earlier work:} The model is that of Aiyagari (1994). A unique steady state together with a two-cycle was known in the deterministic Ramsey model with a borrowing constraint and unequal discount factors (Becker, 1980; Becker and Foias, 1987) and in an exchange economy with uninsurable endowment risk (Calvet, 2001). Endogenous fluctuations were also known in other related economies: Bewley (1986), as described by Huggett (1995), Sorger (1994), and Angeletos and Calvet (2005). Nonmonotone transitions in the one-sector model with idiosyncratic shocks are in Huggett (1995, 1997). Multiple steady states are studied by A\c{c}\i{}kg\"oz (2018), Walsh and Young (2024), Walsh (2026), Liu and Tian (2026) and Atashbar (2026a). The contraction, monotonicity and fixed-point arguments apply standard tools.
 
-\medskip\noindent\textbf{The series:} {\sloppy This is Paper~1 of the research series \emph{Uniqueness and Dynamics in the Aiyagari Model}. Paper~1, \emph{A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}. Paper~2, \emph{A Unique Steady State Does Not Determine the Future in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}. Paper~3, \emph{Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}. All three papers are work in progress.\par}
+\medskip\noindent\textbf{The series:} {\sloppy This is Paper~1 of the research series \emph{Uniqueness and Dynamics in the Aiyagari Model}. Paper~1, \emph{A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}, \href{https://doi.org/10.5281/zenodo.25672721}{doi:10.5281/zenodo.25672721}. Paper~2, \emph{A Unique Steady State Does Not Determine the Future in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}, \href{https://doi.org/10.5281/zenodo.25672812}{doi:10.5281/zenodo.25672812}. Paper~3, \emph{Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}, \href{https://doi.org/10.5281/zenodo.25672814}{doi:10.5281/zenodo.25672814}. All three papers are work in progress.\par}
 
-{\sloppy\begin{thebibliography}{99}\small
+\medskip\noindent\textbf{Changes from Version 1.0:} Sections~\ref{annual} to~\ref{sec:spells} are new. They prove lower bounds on the length of a cycle at annual parameters (Theorems~\ref{duration} to~\ref{annualmain}), extend these bounds to paths on which capital approaches a cycle (Proposition~\ref{asymptotic}), and exclude periodic solutions near a steady state in economies with deterministic saving spells (Theorems~\ref{thm:spells} to~\ref{longspell}). The abstract, the introduction and Section~\ref{sec:impl} are rewritten to include these results. Theorems~\ref{main} and~\ref{unique}, their proofs and their numbers are unchanged.
+
+{\sloppy\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt plus 1pt}
 \bibitem{acik} A\c{c}\i{}kg\"oz, \"O. T. (2018). On the existence and uniqueness of stationary equilibrium in {Bewley} economies with production. \emph{Journal of Economic Theory} 173, 18--55. \href{https://doi.org/10.1016/j.jet.2017.10.006}{doi:10.1016/j.jet.2017.10.006}.
 \bibitem{ai} Aiyagari, S. R. (1994). Uninsured idiosyncratic risk and aggregate saving. \emph{Quarterly Journal of Economics} 109(3), 659--684. \href{https://doi.org/10.2307/2118417}{doi:10.2307/2118417}.
 \bibitem{ac} Angeletos, G.-M. and Calvet, L.-E. (2005). Incomplete-market dynamics in a neoclassical production economy. \emph{Journal of Mathematical Economics} 41(4--5), 407--438. \href{https://doi.org/10.1016/j.jmateco.2004.09.005}{doi:10.1016/j.jmateco.2004.09.005}.
 \bibitem{ata} Atashbar, T. (2026a). Multiple stationary equilibria with positive interest rates in the {Aiyagari} model. Version 1.1. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-positive-return-multiplicity}. \href{https://doi.org/10.5281/zenodo.25306843}{doi:10.5281/zenodo.25306843}.
-\bibitem{two} Atashbar, T. (2026b). A unique steady state does not determine the future in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~2. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}.
-\bibitem{three} Atashbar, T. (2026c). Stationary uniqueness, dynamic determinacy, and global convergence in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~3. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}.
+\bibitem{two} Atashbar, T. (2026b). A unique steady state does not determine the future in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~2. Version 1.1. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}. \href{https://doi.org/10.5281/zenodo.25672812}{doi:10.5281/zenodo.25672812}.
+\bibitem{three} Atashbar, T. (2026c). Stationary uniqueness, dynamic determinacy, and global convergence in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~3. Version 1.1. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}. \href{https://doi.org/10.5281/zenodo.25672814}{doi:10.5281/zenodo.25672814}.
+\bibitem{bk} Baxter, M. and King, R. G. (1995). Measuring business cycles: Approximate band-pass filters for economic time series. NBER Working Paper 5022. \href{https://doi.org/10.3386/w5022}{doi:10.3386/w5022}. Published in \emph{Review of Economics and Statistics} 81(4) (1999), 575--593. \href{https://doi.org/10.1162/003465399558454}{doi:10.1162/003465399558454}.
 \bibitem{becker} Becker, R. A. (1980). On the long-run steady state in a simple dynamic model of equilibrium with heterogeneous households. \emph{Quarterly Journal of Economics} 95(2), 375--382. \href{https://doi.org/10.2307/1885506}{doi:10.2307/1885506}.
 \bibitem{bf} Becker, R. A. and Foias, C. (1987). A characterization of {Ramsey} equilibrium. \emph{Journal of Economic Theory} 41(1), 173--184. \href{https://doi.org/10.1016/0022-0531(87)90011-1}{doi:10.1016/0022-0531(87)90011-1}.
 \bibitem{bm} Becker, R. A. and Mitra, T. (2012). Efficient {Ramsey} equilibria. \emph{Macroeconomic Dynamics} 16(S1), 18--32. \href{https://doi.org/10.1017/S1365100511000538}{doi:10.1017/S1365100511000538}.

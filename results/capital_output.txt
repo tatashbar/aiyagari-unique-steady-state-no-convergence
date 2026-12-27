@@ -1,0 +1,4 @@
+# python3 code/certificates/capital_output.py
+period 7 K/Y must fall below 11/4 max test ratio in millionths 992351
+period 8 K/Y must fall below 7/2 max test ratio in millionths 976964
+PASS trough capital-output restrictions

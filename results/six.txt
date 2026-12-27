@@ -1,0 +1,16 @@
+# python3 code/certificates/six.py
+group 1 cells 17 verified 230
+group 2 cells 8 verified 230
+group 3 cells 4 verified 230
+group 4 cells 2 verified 230
+group 5 cells 3 verified 230
+group 6 cells 16 verified 230
+group 7 cells 8 verified 230
+group 8 cells 4 verified 230
+group 9 cells 4 verified 230
+group 10 cells 14 verified 230
+group 11 cells 7 verified 230
+group 12 cells 7 verified 230
+group 13 cells 26 verified 230
+group 14 cells 22 verified 230
+PASS 3220 six-year infeasibility certificates

@@ -1,4 +1,4 @@
-"""Independent rational enclosures for goods accounting in Tables 1 and 2.
+"""Independent rational enclosures for goods accounting in Tables 1 and 3.
 Uses the root box proved by cycle.py. No floating-point acceptance tests.
 """
 from fractions import Fraction as Q
