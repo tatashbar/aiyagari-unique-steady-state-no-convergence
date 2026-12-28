@@ -25,7 +25,7 @@
 A Unique Steady State Does Not Guarantee\\ Convergence in the Aiyagari Model}
 \author{Tohid Atashbar\thanks{ORCID 0009-0006-9907-2777. The views expressed in this paper are those of the
 author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version 1.4, 27 December 2026\\[1.2ex] {\normalsize This is ongoing work. For the most recent version, check
+\date{Version 1.5, 28 December 2026\\[1.2ex] {\normalsize This is ongoing work. For the most recent version, check
 \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}.}}
 
 \begin{document}
@@ -1916,21 +1916,7 @@ The distinction between an exact cycle and convergence toward it matters for the
 
 \section{How this work was carried out}\label{sec:how}
 
-{\sloppy The modeling work in this paper was carried out by the author with the use of three AI systems,
-\mbox{Astra~6.3} (OpenAI), \mbox{Claude Fable~5.2} and \mbox{Claude Opus~5.6} (Anthropic), along with his own AI modeling tool,
-Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under
-the author's direction and step-by-step guidance. The author chose the problem, directed the work at each
-stage, decided which results to pursue and set the standards of verification. Under that direction
-the results, their proofs, the programs and the first version of the text were obtained with Astra~6.3. The programs were
-then run again with the Claude systems and gave the saved outputs. For Theorems~\ref{main} and~\ref{unique} every proof was
-also derived again with the Claude systems, and separately written programs recomputed the two examples and the derivatives
-and repeated the exclusion of other stationary returns outside $[.249,.251]$ in interval arithmetic. These checks changed no
-theorem and no number. They led to three corrections of the text in Version~1.0: the earlier results on cycles with a unique steady
-state in two neighboring models are stated, the questions answered by the other two papers are not listed as
-unanswered, and the small size of the neighborhood of Theorem~\ref{unique} is reported under ``Limits'' below.
-For Theorems~\ref{duration} to~\ref{annualmain}, \ref{thm:logspell} and~\ref{longspell} the main computations are repeated by second programs with different
-subdivisions or a different method. Of the runs added in Section~\ref{newcoverage}, those of the programs \texttt{lag} and \texttt{moving} are repeated with other arithmetic on the same subdivision of the parameters, and the others are not repeated. For the four-state economy the first cycle and the count of stationary prices are each computed by more than one program. The proofs of the statements added in Version~1.1 were derived again with the Claude systems. For Theorems~\ref{thm:spells} to~\ref{longspell} this check corrected the linearized market-clearing condition, and the proofs and the programs of Theorems~\ref{thm:logspell} and~\ref{longspell} were changed accordingly; the three statements are the same. The tests for random earnings transitions in Section~\ref{sub:random}, added in Version~1.2, use the corrected condition. The proofs of the statements added in Version~1.2 were derived again with the Claude systems, and the first cycle of the four-state economy and its count of stationary equilibria were rebuilt from the primitives with separately written programs. This check changed no theorem and no number of Version~1.2; it restored one row of the table of Theorem~\ref{annualmain} and added statements of scope and of limits. The author is responsible for the content
-and for any errors. The results have not yet been peer reviewed.\par}
+{\sloppy The results, proofs and programs of this paper were developed with the assistance of AI tools, along with the author's Economic Modeling Studio, under the author's direction. The author is responsible for the content and for any errors.\par}
 
 \medskip\noindent\textbf{Status of the results:}
 \begin{itemize}
@@ -1964,16 +1950,16 @@ and for any errors. The results have not yet been peer reviewed.\par}
 
 \medskip\noindent\textbf{The series:} {\sloppy This is Paper~1 of the research series \emph{Uniqueness and Dynamics in the Aiyagari Model}. Paper~1, \emph{A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence}, \href{https://doi.org/10.5281/zenodo.25672721}{doi:10.5281/zenodo.25672721}. Paper~2, \emph{A Unique Steady State Does Not Determine the Future in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}, \href{https://doi.org/10.5281/zenodo.25672812}{doi:10.5281/zenodo.25672812}. Paper~3, \emph{Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}, \href{https://doi.org/10.5281/zenodo.25672814}{doi:10.5281/zenodo.25672814}. Paper~4, \emph{Uniqueness of Transition Paths in the Aiyagari Model}, \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}, \href{https://doi.org/10.5281/zenodo.25695582}{doi:10.5281/zenodo.25695582}. All four papers are work in progress.\par}
 
-\medskip\noindent\textbf{Changes from Version 1.3:} Version~1.4 corrects the sentences on cited work: a unique steady state together with a two-cycle is known in a third earlier model (Angeletos and Calvet, 2005), and the business-cycle range of Baxter and King (1999) and the earnings process of Aiyagari (1994) are stated exactly. The sentences on Paper~4 of the series are those for its Version~1.1, and its DOI is added. No theorem, proof, number or program changed.
+\medskip\noindent\textbf{Changes from Version 1.3:} Version~1.4 corrects the sentences on cited work: a unique steady state together with a two-cycle is known in a third earlier model (Angeletos and Calvet, 2005), and the business-cycle range of Baxter and King (1999) and the earnings process of Aiyagari (1994) are stated exactly. The sentences on Paper~4 of the series are those for its Version~1.1, and its DOI is added. No theorem, proof, number or program changed. Version~1.5 shortens the section on how the work was carried out. No result, proof or program changed.
 
 {\sloppy\begin{thebibliography}{99}\small\setlength{\itemsep}{2pt plus 1pt}
 \bibitem{acik} A\c{c}\i{}kg\"oz, \"O. T. (2018). On the existence and uniqueness of stationary equilibrium in {Bewley} economies with production. \emph{Journal of Economic Theory} 173, 18--55. \href{https://doi.org/10.1016/j.jet.2017.10.006}{doi:10.1016/j.jet.2017.10.006}.
 \bibitem{ai} Aiyagari, S. R. (1994). Uninsured idiosyncratic risk and aggregate saving. \emph{Quarterly Journal of Economics} 109(3), 659--684. \href{https://doi.org/10.2307/2118417}{doi:10.2307/2118417}.
 \bibitem{ac} Angeletos, G.-M. and Calvet, L.-E. (2005). Incomplete-market dynamics in a neoclassical production economy. \emph{Journal of Mathematical Economics} 41(4--5), 407--438. \href{https://doi.org/10.1016/j.jmateco.2004.09.005}{doi:10.1016/j.jmateco.2004.09.005}.
 \bibitem{ata} Atashbar, T. (2026a). Multiple stationary equilibria with positive interest rates in the {Aiyagari} model. Version 1.1. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-positive-return-multiplicity}. \href{https://doi.org/10.5281/zenodo.25306843}{doi:10.5281/zenodo.25306843}.
-\bibitem{two} Atashbar, T. (2026b). A unique steady state does not determine the future in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~2. Version 1.4. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}. \href{https://doi.org/10.5281/zenodo.25672812}{doi:10.5281/zenodo.25672812}.
-\bibitem{three} Atashbar, T. (2026c). Stationary uniqueness, dynamic determinacy, and global convergence in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~3. Version 1.4. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}. \href{https://doi.org/10.5281/zenodo.25672814}{doi:10.5281/zenodo.25672814}.
-\bibitem{paths} Atashbar, T. (2026d). Uniqueness of transition paths in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~4. Version 1.1. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}. \href{https://doi.org/10.5281/zenodo.25695582}{doi:10.5281/zenodo.25695582}.
+\bibitem{two} Atashbar, T. (2026b). A unique steady state does not determine the future in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~2. Version 1.5. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity}. \href{https://doi.org/10.5281/zenodo.25672812}{doi:10.5281/zenodo.25672812}.
+\bibitem{three} Atashbar, T. (2026c). Stationary uniqueness, dynamic determinacy, and global convergence in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~3. Version 1.5. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence}. \href{https://doi.org/10.5281/zenodo.25672814}{doi:10.5281/zenodo.25672814}.
+\bibitem{paths} Atashbar, T. (2026d). Uniqueness of transition paths in the {Aiyagari} model. Uniqueness and Dynamics in the {Aiyagari} Model, Paper~4. Version 1.2. Preprint, not yet peer reviewed. \url{https://github.com/tatashbar/aiyagari-unique-transition-paths}. \href{https://doi.org/10.5281/zenodo.25695582}{doi:10.5281/zenodo.25695582}.
 \bibitem{bk} Baxter, M. and King, R. G. (1999). Measuring business cycles: Approximate band-pass filters for economic time series. \emph{Review of Economics and Statistics} 81(4), 575--593. \href{https://doi.org/10.1162/003465399558454}{doi:10.1162/003465399558454}.
 \bibitem{becker} Becker, R. A. (1980). On the long-run steady state in a simple dynamic model of equilibrium with heterogeneous households. \emph{Quarterly Journal of Economics} 95(2), 375--382. \href{https://doi.org/10.2307/1885506}{doi:10.2307/1885506}.
 \bibitem{bf} Becker, R. A. and Foias, C. (1987). A characterization of {Ramsey} equilibrium. \emph{Journal of Economic Theory} 41(1), 173--184. \href{https://doi.org/10.1016/0022-0531(87)90011-1}{doi:10.1016/0022-0531(87)90011-1}.

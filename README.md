@@ -1,7 +1,7 @@
 # A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model
 
-Tohid Atashbar. Version 1.4, 27 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.4: https://doi.org/10.5281/zenodo.25699739
+Tohid Atashbar. Version 1.5, 28 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25672721 (all versions). Version 1.5: (DOI to come)
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
@@ -59,7 +59,7 @@ It runs 37 programs in `code/certificates/` and 11 runs in `code/four_state/`, i
 
 ## How this work was carried out
 
-The modeling work in this paper was carried out by the author with the use of three AI systems, Astra 6.3 (OpenAI), Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs, the programs and the first version of the text were obtained with Astra 6.3. The programs were then run again with the Claude systems and gave the saved outputs. For Theorems 1 and 2 every proof was also derived again with the Claude systems, and separately written programs recomputed the two examples and the derivatives and repeated the exclusion of other stationary returns outside [.249, .251] in interval arithmetic. These checks changed no theorem and no number. They led to three corrections of the text in Version 1.0: the earlier results on cycles with a unique steady state in two neighboring models are stated, the questions answered by the other two papers are not listed as unanswered, and the small size of the neighborhood of Theorem 2 is reported under "Limits" in the paper. For Theorems 3 to 5, 7 and 8 the main computations are repeated by second programs with different subdivisions or a different method. Of the runs added in Section 14.5, those of the programs lag and moving are repeated with other arithmetic on the same subdivision of the parameters, and the others are not repeated. For the four-state economy the first cycle and the count of stationary prices are each computed by more than one program. The proofs of the statements added in Version 1.1 were derived again with the Claude systems. For Theorems 6 to 8 this check corrected the linearized market-clearing condition, and the proofs and the programs of Theorems 7 and 8 were changed accordingly; the three statements are the same. The tests for random earnings transitions in Section 13.3, added in Version 1.2, use the corrected condition. The proofs of the statements added in Version 1.2 were derived again with the Claude systems, and the first cycle of the four-state economy and its count of stationary equilibria were rebuilt from the primitives with separately written programs. This check changed no theorem and no number of Version 1.2; it restored one row of the table of Theorem 5 and added statements of scope and of limits. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
+The results, proofs and programs of this paper were developed with the assistance of AI tools, along with the author's Economic Modeling Studio, under the author's direction. The author is responsible for the content and for any errors.
 
 See the section of that name in the paper.
 
@@ -67,7 +67,7 @@ The views expressed are those of the author and do not necessarily represent the
 
 ## Changes from Version 1.3
 
-Version 1.2 added Section 15 with Theorem 10 (the four-state economy), Section 14 (higher lower bounds for a 1% output swing, restrictions at every duration and tests for the sign of the stationary return) and Sections 13.3 and 13.4 with Theorem 9 (random earnings during a saving spell). Version 1.3 names Paper 4 of the series and changes nothing else. Version 1.4 corrects sentences on cited work (Angeletos and Calvet, 2005; Baxter and King, 1999; Aiyagari, 1994) and brings the sentences on Paper 4 in line with its Version 1.1. No theorem, proof, number or program changed.
+Version 1.2 added Section 15 with Theorem 10 (the four-state economy), Section 14 (higher lower bounds for a 1% output swing, restrictions at every duration and tests for the sign of the stationary return) and Sections 13.3 and 13.4 with Theorem 9 (random earnings during a saving spell). Version 1.3 names Paper 4 of the series and changes nothing else. Version 1.4 corrects sentences on cited work (Angeletos and Calvet, 2005; Baxter and King, 1999; Aiyagari, 1994) and brings the sentences on Paper 4 in line with its Version 1.1. No theorem, proof, number or program changed. Version 1.5 shortens the section on how the work was carried out. No result, proof or program changed.
 
 ## Licence
 
@@ -75,6 +75,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model.* Version 1.4, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672721 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence.
+Atashbar, T. (2026). *A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model.* Version 1.5, 28 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672721 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
